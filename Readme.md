@@ -366,6 +366,5 @@ SOFTWARE.
 
 ### ⭐ Se este projeto te ajudou, deixe uma estrela!
 
-**Feito com ❤️ e muito ☕ por Pedro Abreu**
 
 </div>
