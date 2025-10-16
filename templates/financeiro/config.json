@@ -1,0 +1,9 @@
+{
+  "vertical": "financeiro",
+  "chatbot_name": "Assistente Financeiro",
+  "branding": {
+    "primary_color": "#1d4ed8",
+    "bot_avatar": "💰",
+    "company_name": "Banco Digital+"
+  }
+}

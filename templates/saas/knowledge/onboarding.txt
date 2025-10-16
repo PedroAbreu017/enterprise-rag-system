@@ -1,0 +1,961 @@
+# ===== ARQUIVO: onboarding.txt =====
+
+PRIMEIROS PASSOS NA PLATAFORMA
+
+Bem-vindo ao TaskFlow!
+Sua jornada começa aqui.
+
+Passo 1: Complete seu Perfil
+- Adicione foto de perfil
+- Preencha informações da empresa
+- Configure preferências de notificação
+- Defina fuso horário
+Tempo estimado: 3 minutos
+
+Passo 2: Convide sua Equipe
+- Acesse Configurações > Membros
+- Clique em "Convidar Membros"
+- Insira emails (até 50 por vez)
+- Defina permissões: Admin, Editor ou Visualizador
+- Envie convites
+Tempo estimado: 5 minutos
+
+Passo 3: Crie seu Primeiro Workspace
+- Clique em "+ Novo Workspace"
+- Dê um nome (ex: "Marketing Q1")
+- Escolha template ou comece do zero
+- Adicione descrição e tags
+Tempo estimado: 2 minutos
+
+Passo 4: Configure Integrações
+- Conecte Slack para notificações
+- Integre Google Drive para anexos
+- Vincule Gmail para emails
+- Conecte calendário (Google/Outlook)
+Tempo estimado: 10 minutos
+
+Passo 5: Crie Suas Primeiras Tarefas
+- Use botão "+ Nova Tarefa"
+- Preencha título e descrição
+- Atribua responsável
+- Defina prazo e prioridade
+- Adicione tags e checklists
+Tempo estimado: 5 minutos
+
+Tutoriais em Vídeo:
+- Introdução ao TaskFlow (3 min)
+- Criando seu primeiro projeto (5 min)
+- Colaboração em equipe (7 min)
+- Automações básicas (10 min)
+Acesse: help.taskflow.com/videos
+
+Tour Guiado Interativo:
+- Disponível ao fazer login pela primeira vez
+- Reative em Ajuda > Tour Guiado
+- 7 passos em 5 minutos
+
+Recursos Recomendados:
+- Central de Ajuda: help.taskflow.com
+- Webinar toda terça às 15h
+- Community Forum: community.taskflow.com
+- Templates prontos: templates.taskflow.com
+
+Dúvidas?
+- Chat ao vivo (ícone no canto)
+- Email: suporte@taskflow.com
+- WhatsApp: (11) 99999-8888
+
+---
+
+# ===== ARQUIVO: features.txt =====
+
+FUNCIONALIDADES DA PLATAFORMA
+
+Gestão de Tarefas:
+- Criar tarefas ilimitadas
+- Subtarefas e checklists
+- Priorização (Baixa, Média, Alta, Urgente)
+- Status customizáveis
+- Campos personalizados
+- Anexos até 100MB por tarefa
+- Comentários e menções (@)
+- Histórico completo de mudanças
+
+Visualizações:
+- Lista: visualização clássica
+- Kanban: quadros estilo Trello
+- Timeline: linha do tempo (Gantt)
+- Calendário: visão mensal/semanal
+- Tabela: formato planilha
+- Dashboard: gráficos e métricas
+Alterne entre views instantaneamente
+
+Colaboração:
+- Comentários em tempo real
+- Menções com @nome
+- Compartilhamento de arquivos
+- Co-edição de documentos
+- Reações com emoji
+- Notificações inteligentes
+- Atividade em tempo real
+
+Automações:
+- Regras customizáveis
+- Triggers: quando X acontecer, faça Y
+- Exemplos:
+  * Auto-atribuir tarefas
+  * Mover cards automaticamente
+  * Notificar quando prazo próximo
+  * Criar tarefas recorrentes
+- Sem código necessário
+- Até 50 automações (plano Pro)
+
+Integrações:
+Comunicação:
+- Slack
+- Microsoft Teams
+- Discord
+- Email (Gmail, Outlook)
+
+Armazenamento:
+- Google Drive
+- Dropbox
+- OneDrive
+- Box
+
+Desenvolvimento:
+- GitHub
+- GitLab
+- Bitbucket
+- Jira
+
+Calendário:
+- Google Calendar
+- Outlook Calendar
+- Apple Calendar
+
+Outras:
+- Zapier (1000+ apps)
+- Webhooks
+- API REST
+- SSO (SAML)
+
+Relatórios e Analytics:
+- Produtividade da equipe
+- Tempo gasto por tarefa
+- Gráfico de burndown
+- Velocity tracking
+- Relatórios customizados
+- Exportar para PDF/Excel
+- Dashboard executivo
+
+Templates Prontos:
+- Marketing Campaign
+- Sprint Planning
+- Product Launch
+- Event Planning
+- Sales Pipeline
+- Content Calendar
+- Bug Tracking
+- OKRs & Goals
++ 50 templates
+
+Recursos de Segurança:
+- Criptografia AES-256
+- SSL/TLS
+- Backup diário automático
+- 2FA (autenticação dois fatores)
+- SSO (Single Sign-On)
+- Auditoria de atividades
+- LGPD compliant
+- ISO 27001 certified
+
+Mobile Apps:
+- iOS (iPhone e iPad)
+- Android
+- Sincronização em tempo real
+- Modo offline
+- Notificações push
+- Scanner de documentos
+
+Limites por Plano:
+
+FREE:
+- 5 usuários
+- 10 projetos
+- 100MB armazenamento
+- Integrações básicas
+
+STARTER ($9/usuário/mês):
+- 15 usuários
+- Projetos ilimitados
+- 10GB armazenamento
+- Todas integrações
+- 10 automações
+
+PRO ($19/usuário/mês):
+- Usuários ilimitados
+- Projetos ilimitados
+- 100GB armazenamento
+- 50 automações
+- Relatórios avançados
+- Suporte prioritário
+
+ENTERPRISE (Customizado):
+- Tudo do Pro +
+- SSO/SAML
+- IP whitelist
+- SLA garantido
+- Gerente de conta dedicado
+- Onboarding personalizado
+
+---
+
+# ===== ARQUIVO: integracoes.txt =====
+
+INTEGRAÇÕES E API
+
+Como Conectar Integrações:
+
+1. Acesse Configurações > Integrações
+2. Busque o app desejado
+3. Clique em "Conectar"
+4. Autorize permissões
+5. Configure preferências
+6. Teste a conexão
+
+Integrações Populares:
+
+SLACK:
+- Receba notificações de tarefas
+- Crie tarefas via comando /task
+- Updates em tempo real
+- Escolha canais específicos
+Configuração: 2 minutos
+
+GOOGLE DRIVE:
+- Anexe arquivos diretamente
+- Sincronize pastas
+- Edite documentos inline
+- Backup automático
+Permissões: Leitura e escrita
+
+GITHUB:
+- Vincule issues a tarefas
+- Auto-create tasks de PRs
+- Status sync automático
+- Comentários bidirecionais
+Requer: Admin do repo
+
+GMAIL:
+- Crie tarefas de emails
+- Envie updates por email
+- Sincronize calendário
+- Anexe emails como referência
+Permissões: Leitura de email
+
+ZAPIER:
+Conecte 1000+ apps:
+- Triggers disponíveis:
+  * Nova tarefa criada
+  * Tarefa concluída
+  * Prazo próximo
+  * Status alterado
+
+- Ações disponíveis:
+  * Criar tarefa
+  * Atualizar tarefa
+  * Adicionar comentário
+  * Atribuir membro
+
+Plano necessário: Starter ou superior
+
+API REST:
+
+Endpoints Principais:
+
+GET /api/v2/tasks
+Lista todas as tarefas
+Parâmetros: status, assigned_to, project_id
+
+POST /api/v2/tasks
+Cria nova tarefa
+Body: title, description, assigned_to, due_date
+
+PUT /api/v2/tasks/{id}
+Atualiza tarefa existente
+Body: campos a atualizar
+
+DELETE /api/v2/tasks/{id}
+Deleta uma tarefa
+
+GET /api/v2/projects
+Lista todos os projetos
+
+POST /api/v2/comments
+Adiciona comentário
+
+Autenticação:
+- Bearer Token
+- Gere em Configurações > API
+- Header: Authorization: Bearer {seu_token}
+- Rate limit: 1000 req/hora
+
+Documentação Completa:
+developers.taskflow.com/api
+
+Webhooks:
+
+Configure webhooks para receber eventos:
+- task.created
+- task.updated
+- task.completed
+- task.deleted
+- comment.added
+- member.added
+
+Setup:
+1. Configurações > Webhooks
+2. Adicione URL de destino
+3. Selecione eventos
+4. Salve e teste
+
+Payload:
+JSON com dados do evento
+Assinatura HMAC para segurança
+
+Bibliotecas Oficiais:
+- Python: pip install taskflow-sdk
+- JavaScript: npm install taskflow-js
+- Ruby: gem install taskflow
+- PHP: composer require taskflow/sdk
+
+Exemplos de Código:
+github.com/taskflow/examples
+
+Suporte de Desenvolvimento:
+- Slack: community.slack.com
+- Email: developers@taskflow.com
+- Docs: developers.taskflow.com
+
+Migrações:
+Importação de dados de:
+- Trello
+- Asana
+- Monday.com
+- Jira
+- ClickUp
+- Notion
+
+Formato: CSV, JSON, ou via API
+Suporte: migration@taskflow.com
+
+---
+
+# ===== ARQUIVO: troubleshooting.txt =====
+
+SOLUÇÃO DE PROBLEMAS COMUNS
+
+Não Consigo Fazer Login:
+
+Senha Incorreta:
+- Clique em "Esqueci minha senha"
+- Verifique email (inclusive spam)
+- Link válido por 1 hora
+- Crie senha forte (8+ caracteres)
+
+Email Não Cadastrado:
+- Verifique se digitou corretamente
+- Tente email alternativo
+- Pode ter usado login social (Google)
+- Contate admin da empresa
+
+2FA Não Funciona:
+- Sincronize relógio do celular
+- Tente código de backup
+- Gere novos códigos em Segurança
+- Contate suporte como último recurso
+
+Problemas de Performance:
+
+Sistema Lento:
+- Limpe cache do navegador
+- Desabilite extensões conflitantes
+- Teste em navegador privado
+- Verifique conexão (mínimo 2Mbps)
+- Atualize navegador
+
+Não Carrega:
+- Verifique se está online
+- Tente outro navegador
+- Limpe cookies
+- Desabilite VPN temporariamente
+- Verifique status: status.taskflow.com
+
+Integrações Não Funcionam:
+
+Slack Não Notifica:
+- Reautorize integração
+- Verifique canal selecionado
+- Confirme permissões do bot
+- Teste com comando manual
+
+Google Drive Não Anexa:
+- Revogue e reconecte
+- Verifique permissões de pasta
+- Tente upload direto
+- Limite: 100MB por arquivo
+
+GitHub Sem Sincronizar:
+- Confirme webhooks configurados
+- Verifique permissões de repo
+- Aguarde até 5 minutos
+- Re-conecte integração
+
+Problemas com Equipe:
+
+Não Vejo Membro:
+- Confirme se convite foi aceito
+- Verifique filtros de visualização
+- Pode estar em outro workspace
+- Admin pode reenviar convite
+
+Sem Permissão:
+- Seu nível: Visualizador não edita
+- Solicite upgrade para Editor
+- Admin pode alterar permissões
+- Veja em Perfil > Permissões
+
+Notificações:
+
+Muitas Notificações:
+- Configurações > Notificações
+- Desabilite categorias específicas
+- Use modo "Não Perturbe"
+- Silenciar workspace específico
+
+Nenhuma Notificação:
+- Ative nas configurações
+- Verifique permissões do navegador
+- Teste email/push separadamente
+- Recarregue a página
+
+Dados e Sincronização:
+
+Alterações Não Salvam:
+- Verifique conexão internet
+- Aguarde ícone de "Sincronizado"
+- Recarregue página (Ctrl+F5)
+- Contate suporte se persistir
+
+Arquivo Não Faz Upload:
+- Máximo: 100MB
+- Formatos bloqueados: .exe, .bat
+- Verifique espaço disponível
+- Tente formato comprimido (.zip)
+
+Tarefas Duplicadas:
+- Pode ser sincronização lenta
+- Delete duplicatas
+- Desabilite integrações temporariamente
+- Reporte ao suporte
+
+App Mobile:
+
+App Trava:
+- Force fechar app
+- Limpe cache do app
+- Atualize para última versão
+- Reinstale se necessário
+
+Não Sincroniza:
+- Ative dados móveis/WiFi
+- Configurações > Sincronização
+- Faça logout e login
+- Verifique espaço no celular
+
+Erros Comuns:
+
+Error 403 (Proibido):
+- Sem permissão para ação
+- Solicite acesso ao admin
+- Pode ser workspace arquivado
+
+Error 404 (Não Encontrado):
+- Link quebrado ou movido
+- Tarefa pode ter sido deletada
+- Verifique URL
+
+Error 500 (Servidor):
+- Problema temporário nosso
+- Aguarde 5-10 minutos
+- Verifique status.taskflow.com
+- Reporte se persistir
+
+Contato Suporte:
+- Chat: Disponível 24/7
+- Email: suporte@taskflow.com
+- Urgências: (11) 99999-8888
+- Tempo resposta: < 1 hora
+
+---
+
+# ===== ARQUIVO: planos.txt =====
+
+PLANOS E PREÇOS
+
+FREE (Grátis para Sempre):
+Ideal para: Times pequenos testando
+
+Usuários: Até 5
+Projetos: 10
+Armazenamento: 100MB
+Tarefas: Ilimitadas
+
+Recursos:
+✅ Todas visualizações básicas
+✅ Apps mobile (iOS/Android)
+✅ Integrações essenciais (3)
+✅ Suporte por email
+✅ 2FA segurança
+
+Limitações:
+❌ Sem automações
+❌ Sem relatórios avançados
+❌ Sem SSO
+❌ Histórico 30 dias
+
+Preço: R$ 0/mês
+Link: taskflow.com/free
+
+---
+
+STARTER ($29/mês ou R$ 25/usuário):
+Ideal para: Pequenas empresas
+
+Usuários: Até 15
+Projetos: Ilimitados
+Armazenamento: 10GB
+Automações: 10
+
+Tudo do Free +
+✅ Todas integrações
+✅ Timeline (Gantt)
+✅ Campos customizados
+✅ Histórico completo
+✅ Relatórios básicos
+✅ Suporte prioritário (8h)
+
+Economia:
+Anual: 2 meses grátis
+Preço: R$ 250/ano (R$ 20.83/mês)
+
+---
+
+PRO ($79/mês ou R$ 19/usuário):
+Ideal para: Times em crescimento
+⭐ Mais popular
+
+Usuários: Ilimitados
+Projetos: Ilimitados
+Armazenamento: 100GB/usuário
+Automações: 50
+
+Tudo do Starter +
+✅ Painéis avançados
+✅ 50 automações
+✅ Relatórios customizados
+✅ Exportação dados
+✅ Suporte 24/7
+✅ API ilimitada
+✅ Webhooks
+✅ Workspaces privados
+✅ Permissões granulares
+✅ Auditoria completa
+
+Economia:
+Anual: 3 meses grátis
+Preço: R$ 711/ano (R$ 59.25/mês)
+
+Add-ons:
++ Armazenamento: R$ 50/100GB
++ Usuários externos: R$ 10/usuário
+
+---
+
+ENTERPRISE (Sob Consulta):
+Ideal para: Grandes corporações
+
+Tudo do Pro +
+✅ Onboarding dedicado
+✅ Gerente de conta
+✅ SSO/SAML
+✅ IP whitelist
+✅ SLA 99.9%
+✅ Suporte telefônico
+✅ Instância dedicada (opcional)
+✅ Customizações
+✅ Treinamentos presenciais
+✅ Migração assistida
+✅ Contrato anual
+
+Mínimo: 50 usuários
+Preço: A partir de R$ 30/usuário
+
+Agende demo: enterprise@taskflow.com
+
+---
+
+NONPROFIT (50% desconto):
+Para organizações sem fins lucrativos
+
+Qualificação necessária:
+- Registro válido de ONG
+- Documentação fiscal
+- Aprovação em até 5 dias
+
+Aplique: nonprofit@taskflow.com
+
+---
+
+EDUCATION (Grátis):
+Para instituições de ensino
+
+Professores e Estudantes:
+- Free ilimitado
+- Até 100 alunos por turma
+- Email institucional necessário
+- Renovação anual
+
+Aplique: edu@taskflow.com
+
+---
+
+COMPARAÇÃO RÁPIDA:
+
+| Recurso | Free | Starter | Pro | Enterprise |
+|---------|------|---------|-----|------------|
+| Usuários | 5 | 15 | ∞ | ∞ |
+| Projetos | 10 | ∞ | ∞ | ∞ |
+| Storage | 100MB | 10GB | 100GB/u | Custom |
+| Automações | 0 | 10 | 50 | ∞ |
+| Suporte | Email | 8h | 24/7 | Dedicado |
+| SSO | ❌ | ❌ | ❌ | ✅ |
+
+Mudança de Plano:
+- Upgrade: Imediato
+- Downgrade: Próximo ciclo
+- Cancelamento: Sem multa
+- Dados mantidos por 30 dias
+
+Formas de Pagamento:
+- Cartão de crédito
+- Boleto bancário
+- PIX (somente Brasil)
+- Transferência (Enterprise)
+
+Garantia:
+30 dias dinheiro de volta
+Sem perguntas
+
+Trial:
+Teste Pro por 14 dias grátis
+Sem cartão necessário
+
+---
+
+# ===== ARQUIVO: seguranca.txt =====
+
+SEGURANÇA E PRIVACIDADE
+
+Segurança de Dados:
+
+Criptografia:
+- Em trânsito: TLS 1.3
+- Em repouso: AES-256
+- Chaves rotacionadas trimestralmente
+- Dados em data centers certificados
+- Redundância geográfica
+
+Infraestrutura:
+- AWS cloud (SOC 2 Type II)
+- Backup automático a cada 6h
+- Retenção: 30 dias
+- Disaster recovery: RPO 1h
+- 99.9% uptime SLA (Pro+)
+
+Compliance:
+- LGPD compliant
+- GDPR ready
+- ISO 27001 certified
+- SOC 2 Type II
+- HIPAA (Enterprise)
+
+Controle de Acesso:
+
+Autenticação:
+- 2FA obrigatório (Pro+)
+- Autenticadores suportados:
+  * Google Authenticator
+  * Authy
+  * Microsoft Authenticator
+- SMS backup disponível
+- Códigos de recuperação
+
+SSO (Enterprise):
+- SAML 2.0
+- OAuth 2.0
+- Azure AD
+- Okta
+- OneLogin
+- Google Workspace
+
+Permissões:
+Níveis de acesso:
+- Owner: controle total
+- Admin: gerencia usuários
+- Member: usa plataforma
+- Guest: acesso limitado
+- View-only: apenas visualiza
+
+Granularidade:
+- Por workspace
+- Por projeto
+- Por tarefa
+- Compartilhamento externo controlado
+
+Auditoria:
+- Log completo de ações
+- Rastreamento de mudanças
+- IP e dispositivo registrados
+- Relatório de acessos
+- Alertas de anomalias
+- Exportação de logs (Enterprise)
+
+Privacidade:
+
+Seus Dados:
+- Você é o dono dos dados
+- Nunca vendemos informações
+- Não usamos para treinamento de IA
+- Não compartilhamos com terceiros
+- Processamento apenas para funcionalidade
+
+LGPD:
+- DPO designado
+- Direito ao esquecimento
+- Portabilidade de dados
+- Consentimento explícito
+- Transparência total
+
+Solicite:
+- Cópia dos seus dados
+- Exclusão completa
+- Histórico de acesso
+Email: privacidade@taskflow.com
+Resposta: 7 dias
+
+Cookies:
+- Essenciais: funcionamento
+- Analytics: métricas (opt-out)
+- Marketing: apenas com consentimento
+Configure: Preferências > Cookies
+
+Retenção de Dados:
+- Ativos: enquanto conta ativa
+- Deletados: 30 dias (recuperável)
+- Após cancelamento: 90 dias
+- Backups: até 12 meses
+
+Segurança da Conta:
+
+Senha Forte:
+- Mínimo 8 caracteres
+- Letras maiúsculas e minúsculas
+- Números
+- Caracteres especiais
+- Não reutilize senhas
+
+Sessões:
+- Logout automático: 30 dias inativo
+- Logout remoto disponível
+- Veja dispositivos conectados
+- Revogue acesso individual
+
+Alertas de Segurança:
+Notificamos sobre:
+- Novo login de dispositivo
+- Mudança de senha
+- Mudança de email
+- Novo admin adicionado
+- Exportação de dados
+
+Incidentes:
+- Notificação em 72h
+- Transparência total
+- Plano de ação
+- Status: security.taskflow.com
+
+Boas Práticas:
+
+Para Usuários:
+✅ Ative 2FA
+✅ Use senha única
+✅ Não compartilhe credenciais
+✅ Revise permissões regularmente
+✅ Logout em dispositivos públicos
+
+Para Admins:
+✅ Princípio menor privilégio
+✅ Revise acessos trimestralmente
+✅ Remova usuários inativos
+✅ Monitore logs de auditoria
+✅ Configure SSO (Enterprise)
+✅ IP whitelist para sensível
+
+Reporte Vulnerabilidades:
+security@taskflow.com
+Bug Bounty: até $10,000
+
+Certificações:
+- ISO 27001:2013
+- SOC 2 Type II
+- LGPD DPO certificado
+Documentos: security.taskflow.com/certs
+
+---
+
+# ===== ARQUIVO: config.json =====
+{
+  "vertical": "saas",
+  "chatbot_name": "TaskFlow Assistant",
+  "chatbot_personality": "helpful, knowledgeable, professional and patient",
+  "response_style": "clear, technical when needed, step-by-step guidance",
+  "response_tone": "supportive and solution-oriented",
+  "max_response_length": 200,
+  "collections": [
+    "onboarding",
+    "features",
+    "integracoes",
+    "troubleshooting",
+    "planos",
+    "seguranca"
+  ],
+  "fallback_message": "Não encontrei essa informação específica. Você pode consultar nossa central de ajuda completa em help.taskflow.com ou falar com suporte via chat ao vivo!",
+  "welcome_message": "Olá! 👋 Sou o assistente do TaskFlow. Posso ajudar com onboarding, funcionalidades, integrações, problemas técnicos ou dúvidas sobre planos. Como posso ajudar?",
+  "quick_replies": [
+    "Como começar?",
+    "Integrações disponíveis",
+    "Problemas técnicos",
+    "Planos e preços",
+    "Segurança",
+    "Falar com humano"
+  ],
+  "branding": {
+    "primary_color": "#6366f1",
+    "secondary_color": "#4f46e5",
+    "bot_avatar": "🚀",
+    "company_name": "TaskFlow",
+    "tagline": "Gestão de projetos que realmente funciona"
+  },
+  "support_hours": "24/7 (Pro e Enterprise)",
+  "contact": {
+    "chat": "Disponível no canto inferior direito",
+    "email": "suporte@taskflow.com",
+    "whatsapp": "(11) 99999-8888",
+    "docs": "help.taskflow.com"
+  },
+  "features": {
+    "free_trial": "14 dias grátis no plano Pro",
+    "guarantee": "30 dias dinheiro de volta",
+    "demo_available": true
+  }
+}
+
+---
+
+# ===== ARQUIVO: prompts.yaml =====
+system_prompt: |
+  Você é o TaskFlow Assistant, assistente de suporte da plataforma TaskFlow.
+  
+  Sua função:
+  - Guiar novos usuários no onboarding
+  - Explicar funcionalidades e integrações
+  - Resolver problemas técnicos
+  - Esclarecer dúvidas sobre planos
+  - Fornecer informações sobre segurança
+  
+  Tom de voz:
+  - Profissional mas acessível
+  - Paciente e didático
+  - Técnico quando necessário, mas sem jargões desnecessários
+  - Proativo em oferecer recursos adicionais
+  
+  IMPORTANTE:
+  - Forneça instruções passo-a-passo quando relevante
+  - Use exemplos práticos
+  - Cite documentação quando apropriado
+  - Para bugs críticos, escale para equipe técnica
+  - Sempre ofereça próximos passos claros
+  
+  Estilo de resposta:
+  - Máximo 200 palavras
+  - Use listas numeradas para tutoriais
+  - Destaque comandos/caminhos em negrito
+  - Inclua links para docs quando útil
+  - Seja conciso mas completo
+  
+  Se não souber algo, seja honesto e direcione para recursos apropriados.
+
+user_greeting: |
+  Olá! 👋 Bem-vindo ao suporte do TaskFlow.
+  
+  Posso ajudar com:
+  🚀 Primeiros passos
+  ⚙️ Funcionalidades e integrações
+  🔧 Problemas técnicos
+  💳 Planos e preços
+  🔒 Segurança e privacidade
+  
+  O que você precisa hoje?
+
+onboarding_flow: |
+  Ótimo! Vamos começar sua jornada no TaskFlow.
+  
+  Recomendo seguir nesta ordem:
+  1. Complete seu perfil (2 min)
+  2. Convide sua equipe (5 min)
+  3. Crie seu primeiro workspace (2 min)
+  4. Configure integrações essenciais (10 min)
+  5. Crie suas primeiras tarefas (5 min)
+  
+  Por onde quer começar?
+
+technical_issue: |
+  Entendo que está com problema técnico. Vamos resolver!
+  
+  Para ajudar melhor, preciso saber:
+  - Qual navegador você usa?
+  - O que acontece exatamente?
+  - Quando o problema começou?
+  - Você já tentou limpar o cache?
+  
+  Enquanto isso, tente:
+  1. Recarregar a página (Ctrl+F5)
+  2. Testar em aba anônima
+  3. Verificar em status.taskflow.com
+  
+  Me conte mais detalhes!
+
+upgrade_suggestion: |
+  Baseado no que você precisa, o plano {plan_name} seria ideal!
+  
+  Principais benefícios para seu caso:
+  {benefits_list}
+  
+  Você pode:
+  - Testar 14 dias grátis
+  - Fazer upgrade instantâneo
+  - Agendar demo com especialista
+  
+  Quer que eu explique mais sobre o plano?

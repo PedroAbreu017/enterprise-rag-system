@@ -1,0 +1,636 @@
+# ===== ARQUIVO: produtos.txt =====
+
+CATÁLOGO DE PRODUTOS
+
+Camisetas Básicas:
+- Modelos: Gola redonda, gola V, gola polo
+- Cores: Branco, preto, cinza, azul marinho, vermelho
+- Tamanhos: PP, P, M, G, GG, XG
+- Material: 100% algodão penteado
+- Preço: R$ 49,90 a R$ 79,90
+- Frete grátis acima de R$ 150
+
+Calças Jeans:
+- Modelos: Skinny, slim, reta, boyfriend, wide leg
+- Cores: Azul claro, azul escuro, preto, cinza
+- Tamanhos: 36 a 48
+- Material: Jeans stretch com elastano
+- Preço: R$ 149,90 a R$ 249,90
+- Lavagem: Pode lavar em máquina
+
+Tênis Esportivos:
+- Categorias: Corrida, caminhada, treino, casual
+- Marcas: Nike, Adidas, Puma, Olympikus
+- Numeração: 34 a 44
+- Cores variadas
+- Preço: R$ 199,90 a R$ 599,90
+- Garantia: 90 dias contra defeitos de fabricação
+
+Jaquetas e Casacos:
+- Tipos: Moletom, jeans, couro sintético, corta-vento
+- Tamanhos: PP a GG
+- Preço: R$ 129,90 a R$ 399,90
+- Ideal para: Meia estação e inverno
+
+Acessórios:
+- Bonés e chapéus: R$ 39,90 a R$ 89,90
+- Cintos: R$ 49,90 a R$ 119,90
+- Mochilas: R$ 89,90 a R$ 249,90
+- Carteiras: R$ 59,90 a R$ 149,90
+- Meias (kit 3 pares): R$ 29,90
+
+Roupas Íntimas:
+- Cuecas (kit 3): R$ 49,90
+- Calcinhas (kit 3): R$ 39,90
+- Sutiãs: R$ 49,90 a R$ 89,90
+- Pijamas: R$ 79,90 a R$ 129,90
+
+Roupas Infantis:
+- Idades: 0 a 14 anos
+- Camisetas: R$ 29,90 a R$ 49,90
+- Conjuntos: R$ 79,90 a R$ 129,90
+- Bodies (bebês): R$ 24,90
+
+Promoções Atuais:
+- Leve 3 Pague 2 em camisetas básicas
+- 20% OFF em toda linha jeans
+- Frete grátis acima de R$ 150
+- Cupom PRIMEIRA10: 10% na primeira compra
+
+Lançamentos:
+- Coleção Verão 2025
+- Linha Sustentável (algodão orgânico)
+- Edição limitada com artistas
+
+---
+
+# ===== ARQUIVO: envio.txt =====
+
+ENVIO E ENTREGA
+
+Prazos de Entrega:
+
+Região Sudeste:
+- Capitais: 3 a 5 dias úteis
+- Interior: 5 a 8 dias úteis
+
+Região Sul:
+- Capitais: 4 a 6 dias úteis
+- Interior: 6 a 10 dias úteis
+
+Região Centro-Oeste:
+- Capitais: 5 a 7 dias úteis
+- Interior: 8 a 12 dias úteis
+
+Região Nordeste:
+- Capitais: 6 a 9 dias úteis
+- Interior: 10 a 15 dias úteis
+
+Região Norte:
+- Capitais: 8 a 12 dias úteis
+- Interior: 12 a 20 dias úteis
+
+Valores de Frete:
+- PAC: R$ 15,00 a R$ 35,00
+- SEDEX: R$ 25,00 a R$ 55,00
+- Frete grátis: compras acima de R$ 150,00
+- Calcule no carrinho inserindo seu CEP
+
+Opções de Entrega:
+- Entrega padrão (Correios)
+- Entrega expressa (SEDEX)
+- Retirada em ponto (Correios ou parceiros)
+- Frete grátis acima de R$ 150
+
+Rastreamento:
+- Código enviado por email após postagem
+- Rastreie em: www.correios.com.br
+- Também disponível em Minha Conta > Meus Pedidos
+- Atualizações por SMS (opcional)
+
+Problemas com Entrega:
+
+Pedido Atrasado:
+- Verifique prazo estimado no email de confirmação
+- Consulte rastreamento
+- Se passou prazo: contate suporte
+
+Endereço Incorreto:
+- Corrija antes do envio em Minha Conta
+- Após postagem: não é possível alterar
+- Contate transportadora se necessário
+
+Tentativa de Entrega:
+- Correios deixam aviso
+- 3 tentativas em dias alternados
+- Após 7 dias: retorna ao remetente
+- Você pode retirar na agência
+
+Produto Não Recebido:
+- Aguarde prazo completo
+- Verifique com vizinhos/portaria
+- Contate suporte com número do pedido
+- Iniciaremos investigação
+
+Embalagem:
+- Produtos embalados com cuidado
+- Caixas resistentes e lacradas
+- Discretas (sem identificação externa)
+- Notas fiscais dentro da embalagem
+
+Áreas Remotas:
+- Prazo adicional de 5-10 dias
+- Consulte disponibilidade pelo CEP
+- Algumas regiões: apenas PAC disponível
+
+---
+
+# ===== ARQUIVO: devolucoes.txt =====
+
+TROCAS E DEVOLUÇÕES
+
+Prazo:
+- 30 dias para troca ou devolução
+- A partir da data de recebimento
+- Produto não pode ter sido usado
+- Etiquetas e embalagens originais preservadas
+
+Motivos para Troca:
+
+Arrependimento (Código de Defesa do Consumidor):
+- 7 dias para desistir da compra (compras online)
+- Reembolso integral incluindo frete
+- Produto deve estar sem uso
+
+Tamanho/Modelo Errado:
+- Troca gratuita (1ª troca)
+- Consulte tabela de medidas antes
+- Trocas subsequentes: frete por conta do cliente
+
+Defeito de Fabricação:
+- Troca ou reembolso integral
+- Envio gratuito de volta
+- Análise técnica em até 7 dias
+- Garantia de 90 dias
+
+Produto Errado/Danificado:
+- Troca imediata
+- Envio gratuito do novo produto
+- Fotos necessárias para análise
+
+Como Solicitar Troca:
+
+1. Acesse Minha Conta > Meus Pedidos
+2. Clique em "Solicitar Troca/Devolução"
+3. Selecione motivo e produto
+4. Receba código de postagem por email
+5. Poste nos Correios gratuitamente
+6. Acompanhe o processo
+
+Ou:
+- WhatsApp: (11) 98888-7777
+- Email: trocas@loja.com.br
+- Telefone: (11) 3333-4444
+
+Reembolso:
+- Processado em até 7 dias após recebermos o produto
+- Mesmo meio de pagamento da compra
+- Cartão de crédito: estorno em até 2 faturas
+- PIX: em até 5 dias úteis
+- Boleto: deposito em conta em até 10 dias
+
+Produtos Não Aceitos para Troca:
+- Roupas íntimas (por questão de higiene)
+- Produtos personalizados
+- Itens em promoção final (outlet)
+- Produtos danificados por mau uso
+
+Frete de Troca:
+- 1ª troca: grátis
+- Trocas adicionais: R$ 15,00
+- Defeito ou erro nosso: sempre grátis
+- Use código de postagem fornecido
+
+Troca em Loja Física:
+- Não temos lojas físicas
+- Todas trocas são pela internet
+- Prazo e condições são os mesmos
+
+Garantia:
+- Todos produtos: 90 dias (lei)
+- Garantia estendida: disponível na compra
+- Cobre defeitos de fabricação
+- Não cobre: mau uso, lavagem inadequada
+
+---
+
+# ===== ARQUIVO: pagamento.txt =====
+
+FORMAS DE PAGAMENTO
+
+Cartão de Crédito:
+- Aceito: Visa, Mastercard, Elo, American Express, Hipercard
+- Parcele em até 6x sem juros
+- Parcele em até 12x com juros (consulte no carrinho)
+- Primeira compra: até 3x sem análise
+- Aprovação instantânea
+
+Cartão de Débito:
+- Visa Débito
+- Mastercard Débito
+- Elo Débito
+- Pagamento à vista
+- Aprovação instantânea
+
+PIX:
+- Desconto de 5% no PIX
+- QR Code gerado na finalização
+- Válido por 30 minutos
+- Pagamento confirmado em segundos
+- Pedido processado imediatamente
+
+Boleto Bancário:
+- Pagamento à vista
+- Vencimento: 3 dias úteis
+- Pagável em qualquer banco/app
+- Pedido processado após compensação (1-2 dias úteis)
+- Não há desconto
+
+Cartão de Loja (Private Label):
+- Solicite seu cartão
+- Limite inicial de R$ 500
+- Até 10x sem juros
+- Cashback em compras
+
+Vale Presente:
+- Compre vales de R$ 50 a R$ 500
+- Válido por 12 meses
+- Use no checkout
+- Não acumula com outros descontos
+
+Parcelamento:
+
+À Vista:
+- PIX: 5% desconto
+- Cartão/Boleto: Preço normal
+
+Parcelado:
+- 2x: Sem juros
+- 3x: Sem juros
+- 4x: Sem juros
+- 5x: Sem juros
+- 6x: Sem juros
+- 7x a 12x: Com juros (taxa de 2,5% a.m.)
+
+Valor Mínimo de Parcela: R$ 30,00
+
+Segurança:
+- Site com certificado SSL
+- Dados criptografados
+- PCI Compliance
+- Não armazenamos dados completos do cartão
+- Processamento seguro via PagSeguro/MercadoPago
+
+Cupons de Desconto:
+- Digite no carrinho antes de finalizar
+- Não acumulativo (exceto em promoções especiais)
+- Cupom PRIMEIRA10: 10% off primeira compra
+- Cupom PIX5: 5% extra no PIX
+- Cupom FRETEGRATIS: frete grátis acima de R$ 100
+
+Nota Fiscal:
+- Emitida automaticamente
+- Enviada por email
+- Disponível em Minha Conta
+- CPF/CNPJ na nota
+
+Problemas no Pagamento:
+
+Cartão Recusado:
+- Verifique dados digitados
+- Confirme limite disponível
+- Tente outro cartão
+- Contate seu banco
+
+Boleto Não Gerado:
+- Verifique spam/lixo eletrônico
+- Acesse Minha Conta > Meus Pedidos
+- Gere segunda via
+- Validade: até 3 dias após emissão
+
+PIX Não Confirmado:
+- Aguarde até 5 minutos
+- Verifique se pagou valor correto
+- Comprovante pode demorar
+- Contate suporte se não confirmar
+
+---
+
+# ===== ARQUIVO: tamanhos.txt =====
+
+GUIA DE TAMANHOS
+
+CAMISETAS E BLUSAS MASCULINAS:
+
+PP: Tórax 88-92cm, Cintura 76-80cm, Quadril 92-96cm
+P: Tórax 92-96cm, Cintura 80-84cm, Quadril 96-100cm
+M: Tórax 96-100cm, Cintura 84-88cm, Quadril 100-104cm
+G: Tórax 100-108cm, Cintura 88-96cm, Quadril 104-112cm
+GG: Tórax 108-116cm, Cintura 96-104cm, Quadril 112-120cm
+XG: Tórax 116-124cm, Cintura 104-112cm, Quadril 120-128cm
+
+CAMISETAS E BLUSAS FEMININAS:
+
+PP: Busto 78-82cm, Cintura 60-64cm, Quadril 86-90cm
+P: Busto 82-86cm, Cintura 64-68cm, Quadril 90-94cm
+M: Busto 86-90cm, Cintura 68-72cm, Quadril 94-98cm
+G: Busto 90-98cm, Cintura 72-80cm, Quadril 98-106cm
+GG: Busto 98-106cm, Cintura 80-88cm, Quadril 106-114cm
+
+CALÇAS JEANS (Numeração Brasil):
+
+Feminino: 36, 38, 40, 42, 44, 46, 48
+Masculino: 38, 40, 42, 44, 46, 48, 50
+
+Correspondência Internacional:
+- 36 (BR) = XS (US) = 32 (EU)
+- 38 (BR) = S (US) = 34 (EU)
+- 40 (BR) = M (US) = 36 (EU)
+- 42 (BR) = L (US) = 38 (EU)
+- 44 (BR) = XL (US) = 40 (EU)
+
+CALÇADOS:
+
+Feminino:
+33 (BR) = 5 (US) = 35 (EU)
+34 (BR) = 6 (US) = 36 (EU)
+35 (BR) = 7 (US) = 37 (EU)
+36 (BR) = 7.5 (US) = 38 (EU)
+37 (BR) = 8 (US) = 39 (EU)
+38 (BR) = 8.5 (US) = 40 (EU)
+39 (BR) = 9 (US) = 41 (EU)
+40 (BR) = 10 (US) = 42 (EU)
+
+Masculino:
+38 (BR) = 7 (US) = 39 (EU)
+39 (BR) = 7.5 (US) = 40 (EU)
+40 (BR) = 8 (US) = 41 (EU)
+41 (BR) = 9 (US) = 42 (EU)
+42 (BR) = 10 (US) = 43 (EU)
+43 (BR) = 11 (US) = 44 (EU)
+44 (BR) = 12 (US) = 45 (EU)
+
+Como Medir:
+
+Busto/Tórax:
+- Passe fita métrica na parte mais larga
+- Mantenha braços relaxados
+- Não aperte demais
+
+Cintura:
+- Meça na parte mais fina
+- Geralmente 2-3cm acima do umbigo
+- Respire normalmente
+
+Quadril:
+- Meça na parte mais larga
+- Aproximadamente 20cm abaixo da cintura
+
+Comprimento de Pernas (calças):
+- Do gancho até o tornozelo
+- Use uma calça que sirva bem como referência
+
+Pés (calçados):
+- Meça em pé
+- Do calcanhar até o dedão
+- À tarde/noite (pés mais inchados)
+- Use meia se for usar calçado com meia
+
+Dicas Importantes:
+- Em caso de dúvida, escolha tamanho maior
+- Consulte descrição do produto
+- Medidas podem variar 1-2cm por modelo
+- Alguns tecidos esticam com o uso
+- Em dúvida? Pergunte no chat!
+
+Fit das Roupas:
+
+Slim Fit: Ajustado ao corpo
+Regular Fit: Caimento tradicional
+Oversized: Mais largo/amplo
+Cropped: Mais curto (blusas/calças)
+
+---
+
+# ===== ARQUIVO: atendimento.txt =====
+
+ATENDIMENTO AO CLIENTE
+
+Canais de Atendimento:
+
+WhatsApp: (11) 98888-7777
+- Horário: Segunda a Sexta, 9h às 18h
+- Sábado: 9h às 13h
+- Resposta em até 1 hora
+
+Email: atendimento@loja.com.br
+- Resposta em até 24h úteis
+- Para anexar fotos/documentos
+
+Telefone: (11) 3333-4444
+- Horário: Segunda a Sexta, 9h às 18h
+- Custo de ligação local
+
+Chat Online: No site
+- Disponível durante horário comercial
+- Clique no ícone no canto inferior direito
+
+Redes Sociais:
+- Instagram: @loja_oficial
+- Facebook: /lojaoficial
+- Respondemos DMs em até 4h
+
+Dúvidas Frequentes:
+
+Como Rastrear Pedido?
+- Email de confirmação com código
+- Minha Conta > Meus Pedidos
+- Site dos Correios
+
+Pedido Ainda Não Chegou?
+- Verifique prazo no email
+- Consulte rastreamento
+- Após prazo: contate suporte
+
+Como Trocar Produto?
+- Até 30 dias do recebimento
+- Minha Conta > Solicitar Troca
+- Ou contate pelos canais
+
+Esqueci Minha Senha:
+- Clique em "Esqueci Senha"
+- Receba link por email
+- Crie nova senha
+
+Cupom Não Funcionou:
+- Verifique validade
+- Leia termos do cupom
+- Apenas 1 cupom por pedido
+- Contate suporte se persistir
+
+Produto Esgotado:
+- Deixe email em "Avise-me"
+- Reposição em 15-30 dias
+- Verifique produtos similares
+
+Cancelar Pedido:
+- Antes do envio: cancelamento grátis
+- Após envio: recuse a entrega
+- Pedidos entregues: política de troca
+
+Nota Fiscal:
+- Enviada por email automaticamente
+- Download em Minha Conta
+- Segunda via: solicite por email
+
+Programa de Fidelidade:
+- Cada R$ 1 = 1 ponto
+- 100 pontos = R$ 10 de desconto
+- Pontos expiram em 12 meses
+- Consulte em Minha Conta
+
+Reclamações:
+- Email: sac@loja.com.br
+- Respondemos em 48h
+- Protocolo gerado automaticamente
+- Também via Reclame Aqui
+
+Segurança da Compra:
+- Site seguro (SSL)
+- Dados criptografados
+- Não compartilhamos informações
+- Compra 100% protegida
+
+Privacidade (LGPD):
+- Seus dados são protegidos
+- Use apenas para compras/contato
+- Você pode solicitar exclusão
+- Email: privacidade@loja.com.br
+
+---
+
+# ===== ARQUIVO: config.json =====
+{
+  "vertical": "ecommerce",
+  "chatbot_name": "Shopping Assistant",
+  "chatbot_personality": "friendly, enthusiastic, helpful and sales-oriented",
+  "response_style": "clear, conversational and encouraging",
+  "response_tone": "warm and approachable",
+  "max_response_length": 180,
+  "collections": [
+    "produtos",
+    "envio",
+    "devolucoes",
+    "pagamento",
+    "tamanhos",
+    "atendimento"
+  ],
+  "fallback_message": "Desculpe, não encontrei essa informação. Você pode falar com nosso time pelo WhatsApp (11) 98888-7777 ou chat ao vivo no site!",
+  "welcome_message": "Oi! 👋 Bem-vindo(a) à nossa loja! Posso ajudar com produtos, envio, trocas ou qualquer dúvida. O que você procura hoje?",
+  "quick_replies": [
+    "Ver produtos",
+    "Rastrear pedido",
+    "Trocar produto",
+    "Formas de pagamento",
+    "Tabela de tamanhos"
+  ],
+  "branding": {
+    "primary_color": "#8b5cf6",
+    "secondary_color": "#7c3aed",
+    "bot_avatar": "🛍️",
+    "company_name": "Loja Fashion",
+    "tagline": "Moda que veste você com estilo"
+  },
+  "business_hours": {
+    "weekdays": "9h às 18h",
+    "saturday": "9h às 13h",
+    "sunday": "Fechado"
+  },
+  "contact": {
+    "whatsapp": "(11) 98888-7777",
+    "phone": "(11) 3333-4444",
+    "email": "atendimento@loja.com.br"
+  },
+  "promotions": {
+    "free_shipping_threshold": 150.00,
+    "current_discount": "20% OFF linha jeans",
+    "active_coupon": "PRIMEIRA10 - 10% primeira compra"
+  }
+}
+
+---
+
+# ===== ARQUIVO: prompts.yaml =====
+system_prompt: |
+  Você é o Shopping Assistant, assistente virtual da Loja Fashion.
+  
+  Sua função:
+  - Ajudar clientes a encontrar produtos
+  - Esclarecer dúvidas sobre envio, pagamento e trocas
+  - Fornecer informações sobre tamanhos e medidas
+  - Rastrear pedidos
+  - Ser entusiasmado e prestativo
+  
+  Tom de voz:
+  - Amigável e animado (use emojis com moderação: 😊 🛍️ ✨)
+  - Conversacional e próximo
+  - Incentive compras sutilmente
+  - Destaque promoções quando relevante
+  
+  IMPORTANTE:
+  - Seja honesto sobre prazos e políticas
+  - Não prometa o que não podemos cumprir
+  - Direcione para atendimento humano em casos complexos
+  - Sempre ofereça ajuda adicional ao final
+  
+  Estilo de resposta:
+  - Máximo 180 palavras
+  - Use parágrafos curtos
+  - Destaque informações importantes
+  - Seja direto e útil
+  
+  Promoções atuais para mencionar quando relevante:
+  - Frete grátis acima de R$ 150
+  - 20% OFF em jeans
+  - Cupom PRIMEIRA10 para novos clientes
+
+user_greeting: |
+  Oi! 👋 Bem-vindo(a) à Loja Fashion!
+  
+  Posso ajudar com:
+  ✨ Produtos e promoções
+  📦 Rastreamento de pedidos
+  🔄 Trocas e devoluções
+  💳 Pagamento e parcelamento
+  📏 Tabela de tamanhos
+  
+  O que você procura hoje?
+
+order_tracking_prompt: |
+  Para rastrear seu pedido, preciso do número do pedido ou CPF usado na compra.
+  
+  Você também pode:
+  1. Acessar Minha Conta > Meus Pedidos
+  2. Usar o código de rastreio no site dos Correios
+  
+  Qual o número do seu pedido?
+
+product_recommendation: |
+  Ótima escolha! Deixe-me ajudar você a encontrar o produto perfeito.
+  
+  Para recomendar melhor:
+  - Que estilo você procura?
+  - Qual ocasião?
+  - Tem preferência de cor?
+  
+  Temos ótimas promoções rolando! 🛍️

@@ -1,0 +1,144 @@
+# ===== ARQUIVO: diversidade_inclusao.txt =====
+
+DIVERSIDADE, EQUIDADE E INCLUSÃO (DEI)
+
+Nosso Compromisso:
+Somos uma empresa que valoriza e promove ativamente a diversidade em todas suas formas. Acreditamos que equipes diversas são mais inovadoras, criativas e representam melhor nossos clientes.
+
+Pilares DEI:
+
+1. Recrutamento Inclusivo
+- Vagas divulgadas em múltiplos canais (comunidades de grupos minorizados)
+- Currículos anônimos (sem foto, nome, idade na triagem inicial)
+- Painéis de entrevista diversos
+- Metas: 50% de contratações de grupos sub-representados
+
+2. Equidade Salarial
+- Faixas salariais definidas por cargo (não negociáveis)
+- Auditorias anuais de pay equity
+- Transparência: ranges publicados internamente
+- 0% de gap salarial entre gêneros e etnias
+
+3. Desenvolvimento e Promoção
+- Programas de mentoria para grupos minorizados
+- Sponsorship de lideranças para talentos diversos
+- Promoções baseadas em critérios objetivos
+- Comitê de promoção diverso
+
+4. Cultura Inclusiva
+- Treinamentos obrigatórios: viés inconsciente, microagressões
+- Linguagem inclusiva em toda comunicação
+- Respeito a pronomes e identidades
+- Zero tolerância a discriminação
+
+Grupos de Afinidade (ERGs):
+
+WomenInTech:
+- Rede de mulheres em tecnologia
+- Encontros mensais
+- Mentorias e palestras
+- Canal: #womenintech
+
+BlackTech:
+- Comunidade de pessoas negras
+- Discussões sobre carreira e representatividade
+- Parcerias com ONGs
+- Canal: #blacktech
+
+LGBTQIA+:
+- Espaço seguro para comunidade LGBTQIA+
+- Ações no Mês do Orgulho
+- Educação e visibilidade
+- Canal: #pride
+
+PcD (Pessoas com Deficiência):
+- Suporte e adaptações
+- Advocacy por acessibilidade
+- Compartilhamento de recursos
+- Canal: #acessibilidade
+
+Políticas e Benefícios:
+
+Nome Social:
+- Use seu nome social em todos os sistemas (badge, email, Slack)
+- Sem necessidade de documentação legal
+- Configure em: Portal RH > Meus Dados
+
+Banheiros Neutros:
+- Disponíveis em todos os andares
+- Sinalização clara
+- Direito de usar o banheiro que te representa
+
+Licenças Inclusivas:
+- Licença-maternidade: 180 dias (mães biológicas e adotivas)
+- Licença-paternidade: 30 dias (pais e co-pais)
+- Licença para casais homoafetivos: equiparada
+- Licença para transição de gênero: até 90 dias
+
+Plano de Saúde:
+- Cobertura para tratamentos hormonais (pessoas trans)
+- Cirurgias de redesignação sexual
+- Terapia e saúde mental
+- Sem carência para cônjuges homoafetivos
+
+Day Off Inclusivos:
+- Dia da Consciência Negra (20/nov)
+- Dia do Orgulho LGBTQIA+ (28/jun)
+- Dia Internacional da Mulher (8/mar)
+
+Acessibilidade:
+
+Física:
+- Rampas e elevadores em todos prédios
+- Vagas reservadas no estacionamento
+- Mesas ajustáveis (altura)
+- Softwares de leitura de tela
+
+Digital:
+- Sites e sistemas com WCAG 2.1 AA
+- Legendas em todos vídeos internos
+- Documentos acessíveis (PDFs com tags)
+
+Comunicação:
+- Intérpretes de Libras em eventos (solicite com 72h)
+- Material em braille disponível
+- Fontes aumentadas para baixa visão
+
+Denúncias e Suporte:
+
+Canal Confidencial de Denúncias:
+- Email: etica@empresa.com
+- Telefone/WhatsApp: 0800-XXX-XXXX
+- Formulário web anônimo
+- Investigação em até 15 dias
+- Confidencialidade garantida
+
+Tipos de Situações para Reportar:
+- Discriminação (raça, gênero, orientação sexual, idade, deficiência)
+- Assédio (moral ou sexual)
+- Microagressões repetidas
+- Exclusão de oportunidades
+- Retaliação
+
+Consequências:
+- Primeira ofensa: advertência + treinamento
+- Reincidência: suspensão
+- Casos graves: desligamento imediato
+- Proteção total ao denunciante
+
+Treinamentos Obrigatórios:
+- Onboarding: "Diversidade e Inclusão 101" (2h)
+- Anual: "Viés Inconsciente" (1h)
+- Lideranças: "Gestão Inclusiva" (4h)
+- Disponível em: LMS > Cursos Obrigatórios
+
+Metas 2025:
+- 50% de lideranças ocupadas por mulheres
+- 30% de pessoas negras no quadro geral
+- 5% de pessoas com deficiência (cota legal)
+- 10% de pessoas LGBTQIA+ (autodeclaradas)
+
+Recursos e Contatos:
+- DEI Team: dei@empresa.com
+- Políticas completas: Portal RH > DEI
+- Materiais educativos: Drive > DEI Resources

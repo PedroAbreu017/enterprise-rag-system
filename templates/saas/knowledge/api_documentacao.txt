@@ -1,0 +1,126 @@
+# ===== ARQUIVO: api_documentacao.txt =====
+
+DOCUMENTAÇÃO DA API - TASKFLOW
+
+Autenticação:
+- Tipo: Bearer Token (JWT)
+- Header: Authorization: Bearer {seu_token}
+- Gerar token: Settings > API Keys > Generate New Key
+- Validade: 90 dias (renovável)
+- Rate limit: 1000 requests/hora
+
+Endpoints Principais:
+
+POST /api/v1/tasks
+Criar nova tarefa
+Body:
+{
+  "title": "Nome da tarefa",
+  "description": "Descrição detalhada",
+  "priority": "high|medium|low",
+  "assigned_to": "user_id",
+  "due_date": "2025-12-31",
+  "project_id": "proj_123",
+  "tags": ["desenvolvimento", "urgente"]
+}
+Response: 201 Created
+
+GET /api/v1/tasks
+Listar tarefas
+Query params:
+- status: open|in_progress|completed|archived
+- assigned_to: user_id
+- project_id: proj_id
+- sort: created_at|due_date|priority
+- limit: 50 (max 100)
+- page: 1
+Response: 200 OK
+
+PUT /api/v1/tasks/{task_id}
+Atualizar tarefa
+Body: campos a atualizar
+Response: 200 OK
+
+DELETE /api/v1/tasks/{task_id}
+Deletar tarefa (soft delete)
+Response: 204 No Content
+
+POST /api/v1/projects
+Criar projeto
+Body:
+{
+  "name": "Nome do Projeto",
+  "description": "Descrição",
+  "team_members": ["user_id_1", "user_id_2"],
+  "deadline": "2025-12-31"
+}
+
+GET /api/v1/users/me
+Informações do usuário autenticado
+
+POST /api/v1/comments
+Adicionar comentário
+Body:
+{
+  "task_id": "task_123",
+  "content": "Texto do comentário",
+  "attachments": ["file_url"]
+}
+
+Webhooks:
+- Configure em Settings > Webhooks
+- Eventos: task.created, task.updated, task.completed, project.created
+- Formato: POST para sua URL com payload JSON
+- Retry: 3 tentativas com backoff exponencial
+
+Exemplos de Código:
+
+JavaScript (Node.js):
+```javascript
+const axios = require('axios');
+
+const api = axios.create({
+  baseURL: 'https://api.taskflow.com/v1',
+  headers: {
+    'Authorization': 'Bearer SEU_TOKEN',
+    'Content-Type': 'application/json'
+  }
+});
+
+// Criar tarefa
+const task = await api.post('/tasks', {
+  title: 'Nova feature',
+  priority: 'high',
+  assigned_to: 'user_123'
+});
+```
+
+Python:
+```python
+import requests
+
+headers = {
+    'Authorization': 'Bearer SEU_TOKEN',
+    'Content-Type': 'application/json'
+}
+
+response = requests.post(
+    'https://api.taskflow.com/v1/tasks',
+    json={'title': 'Nova tarefa', 'priority': 'medium'},
+    headers=headers
+)
+```
+
+Erros Comuns:
+- 401: Token inválido ou expirado
+- 403: Permissões insuficientes
+- 429: Rate limit excedido (aguarde 1 hora)
+- 500: Erro no servidor (contate suporte)
+
+Limites:
+- Free: 100 requests/hora
+- Starter: 500 requests/hora
+- Pro: 2000 requests/hora
+- Enterprise: Ilimitado
+
+Documentação completa: https://docs.taskflow.com/api

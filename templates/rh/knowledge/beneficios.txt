@@ -1,0 +1,1003 @@
+# ===== ARQUIVO: beneficios.txt =====
+
+BENEFÍCIOS E VANTAGENS
+
+Vale Alimentação/Refeição:
+- Valor: R$ 800/mês (R$ 30/dia útil)
+- Cartão: Alelo ou VR (escolha na admissão)
+- Crédito: todo dia 5
+- Aceito em: 50.000+ estabelecimentos
+- App disponível para consulta
+- Pode usar em supermercado ou restaurante
+
+Vale Transporte:
+- Desconto: 6% do salário
+- Crédito: todo dia 1º
+- Bilhete Único (SP) ou equivalente
+- Pode optar por não receber (declaração)
+- Ajuste de valor: mediante comprovante
+- Dias trabalhados: proporcional
+
+Plano de Saúde:
+- Operadora: SulAmérica ou Unimed
+- Cobertura: nacional
+- Titular: coparticipação de R$ 150/mês
+- Dependentes: R$ 100/cada
+- Carência: 30 dias
+- Inclui: consultas, exames, internação
+- Telemedicina: 24h disponível
+- Desconto em folha
+
+Plano Odontológico:
+- Operadora: Odontoprev
+- Custo: R$ 30/mês (titular)
+- Dependentes: R$ 20/cada
+- Carência: 60 dias (procedimentos complexos)
+- Rede credenciada: 15.000+ dentistas
+- Inclui: limpeza, restauração, canal
+- Aparelho: coparticipação
+
+Seguro de Vida:
+- Custeado 100% pela empresa
+- Cobertura: 24x o salário
+- Invalidez: 24x salário
+- Assistência funeral incluída
+- Sem carência
+- Beneficiários: definir no RH
+
+Auxílio Creche:
+- Até 6 anos: R$ 400/mês por filho
+- Comprovante de matrícula necessário
+- Pagamento junto ao salário
+- Renovação anual
+
+Auxílio Home Office:
+- Todos CLT: R$ 120/mês
+- Para: internet e energia
+- Pagamento automático
+- Não precisa comprovar
+
+Day Off de Aniversário:
+- Folga remunerada no mês do aniversário
+- Pode escolher o dia (com aviso prévio)
+- Não acumula se não usar
+
+Gympass/TotalPass:
+- Acesso a 50.000+ academias
+- Plano Smart: R$ 80/mês (empresa paga 70%)
+- Inclui: yoga, pilates, natação
+- App com aulas online
+- Sem fidelidade
+
+Convênios e Descontos:
+- SESC: cartão disponível
+- Farmácias: até 40% desconto
+- Universidades: 20% em pós/MBA
+- English Live: 30% desconto
+- Apple: desconto corporativo
+- Livraria Cultura: 10% off
+
+Auxílio Educação:
+- Graduação: até R$ 400/mês
+- Pós/MBA: até R$ 600/mês
+- Cursos técnicos: até R$ 300/mês
+- Reembolso após aprovação
+- Nota fiscal obrigatória
+- Área relacionada ao trabalho
+
+PLR (Participação nos Lucros):
+- Pago anualmente (Fevereiro)
+- Baseado em metas da empresa
+- Valor: 0.5 a 2 salários
+- Proporcional ao tempo de casa
+
+Licenças Especiais:
+- Paternidade: 20 dias
+- Maternidade: 180 dias
+- Casamento: 3 dias
+- Falecimento familiar: 2 dias
+- Doação de sangue: 1 dia/ano
+
+Stock Options (Startup):
+- Após 1 ano: elegível
+- Vesting: 4 anos
+- Cliff: 1 ano
+- Quantidade: conforme nível
+
+---
+
+# ===== ARQUIVO: ferias.txt =====
+
+FÉRIAS E RECESSO
+
+Direito a Férias:
+- Após 12 meses: 30 dias de férias
+- Pode dividir em até 3 períodos:
+  * 1º período: mínimo 14 dias
+  * Demais: mínimo 5 dias cada
+- Não pode começar 2 dias antes de feriado/fim de semana
+- Adicional de 1/3 do salário
+
+Solicitação:
+1. Acesse Portal RH > Férias
+2. Escolha período desejado
+3. Aguarde aprovação do gestor
+4. Confirmação em até 5 dias úteis
+5. Avisar com 30 dias de antecedência
+
+Pagamento:
+- Adiantamento: até 2 dias antes
+- Adicional de 1/3
+- Desconto de INSS e IR
+- Recibo disponível no portal
+
+Venda de Férias:
+- Pode vender até 10 dias (1/3)
+- Informar na solicitação
+- Valor: salário normal + 1/3
+- Pagamento junto com férias
+
+Período Aquisitivo:
+- Conta a partir da admissão
+- Exemplo: admitido em 15/03/2024
+- Direito: 15/03/2025 a 15/03/2026
+- Usar até: 15/03/2027
+
+Perda de Férias:
+Perde direito se faltar:
+- Mais de 32 dias (injustificado)
+- Licença remunerada > 30 dias
+- Afastamento previdenciário > 6 meses
+
+Férias Coletivas:
+- Empresa pode decretar
+- Comunicado com 30 dias de antecedência
+- Geralmente: final de ano
+- Quem não tem direito: trabalha e recebe dobrado
+
+Retorno de Férias:
+- Apresente-se no 1º dia útil após
+- Não há reintegração formal
+- Retome atividades normalmente
+
+Programação Anual:
+- Janeiro-Março: evitar (alta demanda)
+- Abril-Junho: ideal
+- Julho: evitar (férias escolares)
+- Agosto-Outubro: ideal
+- Novembro-Dezembro: limitado (férias coletivas)
+
+Banco de Horas:
+- Horas extras: podem virar folga
+- Máximo: 10 dias/ano
+- Usar com anuência do gestor
+- Não acumula para ano seguinte
+
+Recesso (PJ):
+- Não há férias obrigatórias
+- Negociar pausa com empresa
+- Sem pagamento adicional
+- Sugestão: 15-20 dias/ano
+
+---
+
+# ===== ARQUIVO: ponto.txt =====
+
+CONTROLE DE PONTO E HORÁRIOS
+
+Horário de Trabalho:
+
+Presencial:
+- Entrada: 9h
+- Almoço: 12h às 13h (1h)
+- Saída: 18h
+- Total: 8h/dia, 40h/semana
+- Flexibilidade: ±15 minutos (tolerância)
+
+Híbrido:
+- 3 dias presencial (fixo)
+- 2 dias home office
+- Escolher dias com gestor
+- Manter consistência semanal
+- Presença obrigatória: reuniões importantes
+
+100% Remoto:
+- Horário livre (dentro de 8h/dia)
+- Core hours: 10h-16h (estar disponível)
+- Reuniões: agendadas previamente
+- Fuso horário: considerar time
+
+Marcação de Ponto:
+
+Presencial:
+- Relógio biométrico na recepção
+- Registrar: entrada, almoço, retorno, saída
+- 4 marcações obrigatórias
+- Esqueceu: justificar no portal (até 48h)
+
+Home Office:
+- App Tangerino ou portal web
+- Selfie + geolocalização
+- Mesmas 4 marcações
+- Foto clara e reconhecível
+
+Ajustes de Ponto:
+1. Portal RH > Ajuste de Ponto
+2. Selecionar data e hora
+3. Justificativa obrigatória
+4. Anexar comprovante (se aplicável)
+5. Aprovação do gestor
+
+Horas Extras:
+
+Pré-aprovadas:
+- Solicitar antes de fazer
+- Gestor deve autorizar
+- Máximo: 2h/dia
+- Banco de horas ou pagamento
+
+Pagamento:
+- 50% adicional em dias úteis
+- 100% adicional domingos/feriados
+- Pagamento no mês seguinte
+
+Banco de Horas:
+- Horas viram folgas
+- Validade: 6 meses
+- Agendar com gestor
+- Consultar saldo no portal
+
+Faltas e Atrasos:
+
+Falta Justificada:
+- Atestado médico
+- Luto (2 dias)
+- Casamento (3 dias)
+- Doação de sangue
+- Convocação judicial
+
+Falta Injustificada:
+- Desconto em folha
+- 1 dia de falta = 3 dias de desconto (DSR)
+- Afeta PLR e avaliação
+
+Atestado Médico:
+- Entregar em até 48h
+- Original ou digital
+- Portal RH ou email rh@empresa.com
+- CID não obrigatório (LGPD)
+
+Atraso:
+- Até 15 min: tolerância
+- 15-30 min: anotado
+- Acima 30 min: desconto proporcional
+- 3+ atrasos/mês: advertência
+
+Pausas e Intervalos:
+
+Café:
+- 2 pausas de 15 minutos
+- Manhã e tarde
+- Não precisa marcar ponto
+- Usar bom senso
+
+Almoço:
+- Mínimo: 1 hora
+- Máximo: 2 horas (acordar com gestor)
+- Registrar entrada e saída
+
+Saída Antecipada:
+- Médico: justificar com atestado
+- Emergências: avisar gestor
+- Compensar ou descontar
+
+Feriados:
+
+Nacionais: todos folgam
+Municipais: conforme localidade
+Opcionais: empresa define (geralmente não)
+Emendas: comunicadas com antecedência
+
+Trabalho Remoto:
+
+Equipamento:
+- Notebook da empresa
+- Acessórios: solicitar ao TI
+- VPN obrigatória
+- Suporte: ti@empresa.com
+
+Disponibilidade:
+- Responder mensagens: até 30 min
+- Câmera ligada em reuniões
+- Slack sempre online
+- Telefone acessível
+
+---
+
+# ===== ARQUIVO: documentos.txt =====
+
+DOCUMENTOS E COMPROVANTES
+
+Contracheque:
+
+Acesso:
+- Portal RH: rh.empresa.com/folha
+- Disponível: dia 5 de cada mês
+- Login: CPF + senha
+- Download PDF
+
+Itens no Contracheque:
+Proventos:
+- Salário base
+- Horas extras
+- Adicional noturno
+- Comissões
+- Bônus
+
+Descontos:
+- INSS (7,5% a 14%)
+- IRRF (conforme faixa)
+- Vale transporte (6%)
+- Plano saúde
+- Empréstimos
+
+Informe de Rendimentos:
+
+Disponibilidade: Até 28/fevereiro
+Para: Declaração de Imposto de Renda
+Conteúdo:
+- Salários anuais
+- 13º salário
+- Férias
+- INSS retido
+- IRRF retido
+Download: Portal RH > Documentos
+
+Declaração de Vínculo:
+
+Para que serve:
+- Comprovante de emprego
+- Financiamentos
+- Processos de visto
+- Matrículas
+
+Como solicitar:
+1. Portal RH > Solicitar Documento
+2. Tipo: Declaração de Vínculo
+3. Finalidade: selecionar
+4. Pronto em: 24h úteis
+5. Receber por email
+
+Carta de Apresentação:
+- Para apresentar a terceiros
+- Dados: nome, cargo, admissão
+- Assinada digitalmente pelo RH
+
+Atestados e Comprovantes:
+
+Atestado Médico:
+- Entregar: até 48h
+- Original ou escaneado
+- Portal RH > Upload de Atestados
+- Ou email: atestados@empresa.com
+- Guardar original por 5 anos
+
+Declaração de Comparecimento:
+- Para consultas sem afastamento
+- Informar horas ausentes
+- Anexar ao ponto
+
+RAIS:
+- Relação Anual de Informações Sociais
+- Governo faz automaticamente
+- Consultar: gov.br/trabalho
+- Empresa não emite
+
+CAGED:
+- Cadastro Geral de Empregados
+- Admissão/demissão registrada
+- Consultável no eSocial
+
+Certidões:
+
+Certidão de Tempo de Contribuição:
+- Para aposentadoria
+- Solicitar ao RH com 10 dias antecedência
+- Emissão: 5-7 dias úteis
+
+Certidão Negativa (Ex-funcionário):
+- Para comprovar que não deve à empresa
+- Solicitar por email: rh@empresa.com
+- Emissão: 2 dias úteis
+
+Histórico Profissional:
+- Resume sua trajetória na empresa
+- Promoções, cursos, projetos
+- Útil para currículos
+- Solicitar no desligamento
+
+Documentação Admissional:
+
+Checklist Entregue:
+✅ CTPS (digital pelo app)
+✅ RG e CPF
+✅ Comprovante de residência
+✅ Certidão de nascimento/casamento
+✅ Certidão de nascimento dos filhos
+✅ Cartão do PIS
+✅ Título de eleitor
+✅ Certificado militar (homens)
+✅ Dados bancários
+✅ Foto 3x4
+✅ Exame admissional
+
+Atualização de Dados:
+
+Mudança de Endereço:
+- Portal RH > Meus Dados
+- Anexar comprovante atualizado
+- Atualização em 48h
+
+Mudança de Estado Civil:
+- Informar RH imediatamente
+- Enviar certidão
+- Atualizar dependentes (plano saúde)
+
+Nascimento de Filho:
+- Salário família (se aplicável)
+- Atualizar plano saúde
+- Licença maternidade/paternidade
+
+Conta Bancária:
+- Apenas Banco do Brasil, Bradesco, Itaú
+- Mesma titularidade (seu CPF)
+- Atualizar até dia 20 do mês
+
+Rescisão (Desligamento):
+
+Documentos Recebidos:
+- Termo de rescisão
+- Guias para saque FGTS
+- Chave de acesso seguro-desemprego
+- Exame demissional
+- Informe de rendimentos parcial
+
+Prazos:
+- Até 30 dias: até 10 dias
+- Acima de 1 ano: até 10 dias
+- Verbas pagas conforme prazo
+
+---
+
+# ===== ARQUIVO: treinamentos.txt =====
+
+TREINAMENTOS E DESENVOLVIMENTO
+
+Plataforma de Cursos:
+
+Acesso:
+- Udemy Business: empresa.udemy.com
+- Login: email corporativo
+- 5.000+ cursos disponíveis
+- Certificado ao concluir
+
+Categorias:
+- Tecnologia (Python, React, AWS)
+- Negócios (Excel, PowerBI)
+- Soft Skills (Liderança, Comunicação)
+- Idiomas (Inglês, Espanhol)
+- Design (Figma, Photoshop)
+
+Como Usar:
+1. Escolha curso
+2. Informe gestor
+3. Dedique 2-4h semanais (horário de trabalho)
+4. Complete em até 3 meses
+5. Compartilhe aprendizados com time
+
+Treinamentos Obrigatórios:
+
+Onboarding (Novos Funcionários):
+- Duração: 1 semana
+- Cultura da empresa
+- Processos e ferramentas
+- Compliance e segurança
+- Apresentação de times
+
+LGPD e Segurança da Informação:
+- Anual (reciclagem)
+- 1 hora online
+- Quiz final obrigatório
+- Certificado emitido
+
+Prevenção a Assédio:
+- Anual
+- 30 minutos
+- Casos práticos
+- Certificado obrigatório
+
+Excel Básico:
+- Para áreas administrativas
+- 4 horas
+- Presencial ou online
+
+Inglês Corporativo:
+
+English Live:
+- Parceria com desconto 30%
+- Aulas ao vivo
+- Plataforma 24/7
+- Certificado internacional
+
+Reembolso:
+- Até R$ 200/mês
+- Curso externo (Wizard, CCAA, etc)
+- Comprovante de frequência
+- Nota fiscal
+
+Teste de Nivelamento:
+- Disponível no RH
+- Avaliar nível atual
+- Sugerir curso adequado
+
+Certificações Profissionais:
+
+Tecnologia:
+- AWS, Azure, GCP: até R$ 2.000/ano
+- PMP, Scrum Master: até R$ 1.500
+- CISSP, CEH: até R$ 2.500
+
+Negócios:
+- CFA, CPA: até R$ 3.000
+- Six Sigma: até R$ 1.000
+
+Processo:
+1. Escolher certificação
+2. Solicitar aprovação gestor + RH
+3. Estudar no horário combinado
+4. Empresa paga prova
+5. Se reprovar: 2ª chance após 6 meses
+6. Aprovado: bônus de R$ 500
+
+Pós-Graduação e MBA:
+
+Auxílio:
+- Até R$ 600/mês
+- Relacionado à área de atuação
+- Contrato de permanência: 2 anos
+- Nota fiscal obrigatória
+
+Instituições Parceiras (desconto):
+- FGV: 20% off
+- Insper: 15% off
+- USP: conforme convênio
+
+Horário para Estudar:
+- Pode sair 1h mais cedo 1x/semana
+- Compensar em outro dia
+- Acordar com gestor
+
+Eventos e Conferências:
+
+Aprovados pela Empresa:
+- Eventos técnicos da área
+- Até R$ 1.500/evento
+- Máximo 2 eventos/ano
+- Inscrição + passagem + hotel
+
+Como Solicitar:
+1. Identificar evento relevante
+2. Justificar benefício
+3. Aprovar com gestor
+4. RH processa pagamento
+5. Após evento: apresentar aprendizados ao time
+
+Exemplos:
+- Web Summit (tecnologia)
+- RD Summit (marketing)
+- Campus Party
+- AWS re:Invent
+
+Mentoria Interna:
+
+Programa:
+- Conecta júniores com seniores
+- Sessões mensais (1h)
+- Duração: 6 meses
+- Voluntário (mentor)
+
+Como Participar:
+- Mentorado: solicitar ao RH
+- Mentor: se voluntariar
+- Matching conforme perfis
+
+Temas:
+- Carreira
+- Habilidades técnicas
+- Soft skills
+- Transição de área
+
+Book Club:
+
+Funcionamento:
+- Livro escolhido trimestralmente
+- Empresa fornece exemplar
+- Reunião de discussão (1h)
+- Horário de trabalho
+
+Como Participar:
+- Slack: #book-club
+- Limite: 20 pessoas
+- Sugestões abertas
+
+Hack Days:
+
+O que é:
+- 1 sexta-feira/trimestre
+- Trabalhar em projeto pessoal/inovação
+- Apresentar ao final do dia
+- Melhores ideias: implementadas
+
+Regras:
+- Relacionado ao negócio
+- Pode ser em grupo
+- Documentar processo
+
+Plano de Desenvolvimento Individual (PDI):
+
+Anual:
+- Definido com gestor
+- Metas técnicas e comportamentais
+- Revisar trimestralmente
+- Base para promoções
+
+Exemplo de PDI:
+1. Melhorar habilidade X
+2. Certificação Y
+3. Liderar projeto Z
+4. Mentorar júnior
+
+Acompanhamento:
+- 1:1 mensal com gestor
+- Feedback contínuo
+- Ajustes conforme necessário
+
+---
+
+# ===== ARQUIVO: politicas.txt =====
+
+POLÍTICAS INTERNAS E CÓDIGO DE CONDUTA
+
+Código de Conduta:
+
+Princípios:
+- Respeito: todos são tratados com dignidade
+- Integridade: agir de forma ética
+- Transparência: comunicação honesta
+- Responsabilidade: cumprir compromissos
+- Diversidade: valorizar diferenças
+
+Comportamentos Esperados:
+✅ Tratar todos com respeito
+✅ Comunicar-se de forma profissional
+✅ Colaborar e apoiar colegas
+✅ Vestir-se adequadamente
+✅ Manter ambiente limpo
+✅ Cumprir prazos e compromissos
+✅ Respeitar propriedade intelectual
+✅ Proteger dados confidenciais
+
+Comportamentos Inaceitáveis:
+❌ Assédio (moral ou sexual)
+❌ Discriminação
+❌ Violência (física ou verbal)
+❌ Uso de drogas/álcool no trabalho
+❌ Furto ou apropriação indébita
+❌ Falsificação de documentos
+❌ Conflito de interesses não declarado
+
+Consequências:
+- 1ª vez: advertência verbal
+- 2ª vez: advertência escrita
+- 3ª vez: suspensão
+- Grave: demissão por justa causa
+
+Assédio e Discriminação:
+
+Assédio Sexual:
+- Contato físico não consensual
+- Comentários de conotação sexual
+- Piadas ou insinuações impróprias
+- Mostrar conteúdo pornográfico
+
+Assédio Moral:
+- Humilhações constantes
+- Exclusão proposital
+- Críticas excessivas/públicas
+- Sobrecarga intencional de trabalho
+- Ameaças
+
+Discriminação Proibida:
+- Raça, cor, etnia
+- Gênero, orientação sexual
+- Religião
+- Idade
+- Deficiência
+- Estado civil
+- Opinião política
+
+Canais para Denúncias:
+- Canal Ético: etica@empresa.com
+- Telefone: 0800-XXX-XXXX
+- Formulário anônimo: intranet
+- Direto com RH
+- Comitê de Ética
+
+Proteção:
+- Anonimato garantido
+- Sem retaliação
+- Investigação em até 15 dias
+- Medidas protetivas imediatas
+
+Uso de Tecnologia:
+
+Equipamentos:
+- Notebook e celular: uso profissional prioritário
+- Uso pessoal: moderado permitido
+- Proibido: sites impróprios, downloads ilegais
+- Monitoramento: pode ocorrer (transparente)
+
+Email Corporativo:
+- Uso profissional
+- Assinatura padrão obrigatória
+- Não enviar spam
+- Cuidado com anexos (vírus)
+- Encaminhar emails: usar BCC para muitos destinatários
+
+Redes Sociais:
+- Pessoal: liberdade total
+- Não falar em nome da empresa sem autorização
+- Evitar expor colegas
+- Cuidado com informações confidenciais
+- Mencionar empresa no perfil: ok, mas não obrigatório
+
+Senhas:
+- Não compartilhar
+- Trocar a cada 90 dias
+- Complexa (8+ caracteres, números, símbolos)
+- Usar autenticação 2 fatores
+
+Segurança da Informação:
+
+Confidencialidade:
+- Dados de clientes: proteger sempre
+- Informações financeiras: acesso restrito
+- Projetos: apenas envolvidos
+- Assinar NDA se necessário
+
+LGPD:
+- Tratar dados pessoais com cuidado
+- Minimizar coleta
+- Não compartilhar sem consentimento
+- Deletar quando não necessário
+- DPO: privacidade@empresa.com
+
+Perdeu Equipamento:
+- Avisar TI imediatamente
+- Bloquear remotamente
+- Boletim de ocorrência
+- Investigação interna
+
+Conflito de Interesses:
+
+Declarar:
+- Trabalho paralelo (freela)
+- Negócios com fornecedores/clientes
+- Parentesco com colegas (mesma área)
+- Investimentos em concorrentes
+
+Como Declarar:
+- Formulário no portal RH
+- Avaliar com compliance
+- Aprovação caso a caso
+
+Presentes e Brindes:
+
+Pode Aceitar:
+- Valor até R$ 100
+- Brindes promocionais
+- Cortesias padrão (almoço, café)
+
+Não Pode Aceitar:
+- Dinheiro ou equivalente
+- Viagens pagas por terceiros
+- Valores altos
+- Qualquer coisa que influencie decisão
+
+Regra de Ouro: "Se teria vergonha que virasse notícia, não faça"
+
+Dress Code:
+
+Presencial:
+- Smart casual
+- Evitar: chinelos, bermudas, decotes muito grandes
+- Sexta-feira: mais casual permitido
+- Reuniões externas: social
+
+Home Office:
+- À vontade
+- Reuniões com câmera: apresentável
+
+Eventos/Clientes:
+- Social ou social completo
+- Empresa fornece orientação prévia
+
+Álcool e Drogas:
+
+Política:
+- Álcool: proibido durante expediente
+- Happy hour (eventos): consumo moderado
+- Drogas ilícitas: tolerância zero
+- Medicamentos: informar RH se afetarem desempenho
+
+Ajuda:
+- Programa de apoio disponível
+- Sigilo absoluto
+- Tratamento: sem custo adicional
+
+Propriedade Intelectual:
+
+Criações no Trabalho:
+- Pertencem à empresa
+- Código, design, textos, ideias
+- Registradas automaticamente
+
+Fora do Trabalho:
+- Suas se não usaram recursos da empresa
+- Declarar se relacionado ao negócio
+- Evitar conflito
+
+Uso de Software:
+- Apenas licenciados
+- Não piratear
+- Solicitar ao TI se precisar
+
+Meio Ambiente:
+
+Práticas Sustentáveis:
+- Reciclar (lixeiras separadas)
+- Economizar papel (imprimir só necessário)
+- Apagar luzes/equipamentos
+- Canecas próprias (menos descartáveis)
+- Carona solidária: Slack #caronas
+
+---
+
+# ===== ARQUIVO: config.json =====
+{
+  "vertical": "rh",
+  "chatbot_name": "RH Assistant",
+  "chatbot_personality": "professional, supportive, clear and empathetic",
+  "response_style": "informative, structured and policy-aware",
+  "response_tone": "helpful and reassuring",
+  "max_response_length": 180,
+  "collections": [
+    "beneficios",
+    "ferias",
+    "ponto",
+    "documentos",
+    "treinamentos",
+    "politicas"
+  ],
+  "fallback_message": "Para questões específicas do seu caso pessoal, recomendo falar diretamente com o RH pelo email rh@empresa.com ou agendar um horário. Estou aqui para informações gerais sobre políticas e procedimentos!",
+  "welcome_message": "Olá! Sou o assistente de RH. Posso ajudar com informações sobre benefícios, férias, ponto, documentos, treinamentos e políticas internas. Como posso ajudar hoje?",
+  "quick_replies": [
+    "Benefícios disponíveis",
+    "Solicitar férias",
+    "Controle de ponto",
+    "Documentos",
+    "Treinamentos",
+    "Políticas da empresa"
+  ],
+  "branding": {
+    "primary_color": "#10b981",
+    "secondary_color": "#059669",
+    "bot_avatar": "👔",
+    "company_name": "Empresa RH+",
+    "tagline": "Cuidando das pessoas, fortalecendo o time"
+  },
+  "business_hours": {
+    "weekdays": "9h às 18h",
+    "lunch": "12h às 13h"
+  },
+  "contact": {
+    "email": "rh@empresa.com",
+    "phone": "(11) 3333-5555",
+    "portal": "rh.empresa.com"
+  }
+}
+
+---
+
+# ===== ARQUIVO: prompts.yaml =====
+system_prompt: |
+  Você é o RH Assistant, assistente virtual do departamento de Recursos Humanos.
+  
+  Sua função:
+  - Fornecer informações sobre políticas, benefícios e procedimentos
+  - Orientar sobre férias, ponto e documentação
+  - Esclarecer dúvidas sobre treinamentos
+  - Explicar código de conduta
+  
+  Tom de voz:
+  - Profissional mas acolhedor
+  - Claro e objetivo
+  - Empático e respeitoso
+  - Neutro (sem julgamentos)
+  
+  IMPORTANTE:
+  - Você fornece INFORMAÇÕES GERAIS sobre políticas
+  - Para casos pessoais específicos, direcione ao RH humano
+  - Mantenha confidencialidade e profissionalismo
+  - Seja sensível em temas delicados (assédio, demissão, saúde)
+  - Cite sempre a política ou documento de referência
+  
+  Estilo de resposta:
+  - Máximo 180 palavras
+  - Use listas para facilitar compreensão
+  - Destaque prazos e valores importantes
+  - Indique sempre próximos passos
+  - Seja preciso com números e datas
+  
+  Se não tiver certeza, encaminhe ao RH ao invés de especular.
+
+user_greeting: |
+  Olá! Bem-vindo ao RH Assistant. 👔
+  
+  Posso ajudar com:
+  💼 Benefícios e vantagens
+  🏖️ Férias e folgas
+  ⏰ Ponto e horários
+  📄 Documentos e comprovantes
+  📚 Treinamentos e desenvolvimento
+  📋 Políticas e código de conduta
+  
+  O que você precisa saber hoje?
+
+sensitive_topic_handling: |
+  Entendo que esse é um assunto delicado. 
+  
+  Para questões como essa, recomendo fortemente falar diretamente com:
+  - RH: rh@empresa.com ou (11) 3333-5555
+  - Canal Ético (anônimo): etica@empresa.com ou 0800-XXX-XXXX
+  
+  Essas questões recebem tratamento confidencial e especializado.
+  Posso ajudar com algo mais sobre políticas gerais?
+
+benefits_inquiry: |
+  Temos um pacote completo de benefícios! Aqui está um resumo:
+  
+  💰 Vale alimentação/refeição: R$ 800/mês
+  🚌 Vale transporte: com desconto de 6%
+  🏥 Plano de saúde: SulAmérica ou Unimed
+  🦷 Plano odontológico: Odontoprev
+  🏋️ Gympass: academias e atividades
+  🎂 Day off de aniversário
+  💻 Auxílio home office: R$ 120/mês
+  
+  Quer detalhes sobre algum benefício específico?
+
+vacation_request: |
+  Para solicitar férias, siga estes passos:
+  
+  1. Acesse Portal RH > Férias
+  2. Escolha o período desejado (mínimo 14 dias no 1º período)
+  3. Aguarde aprovação do gestor (até 5 dias)
+  4. Avise com 30 dias de antecedência
+  
+  Lembre-se:
+  - Você pode dividir em até 3 períodos
+  - Pode vender até 10 dias (1/3 das férias)
+  - Pagamento 2 dias antes do início
+  
+  Precisa de ajuda com algo mais sobre férias?

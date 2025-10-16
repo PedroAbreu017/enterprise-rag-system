@@ -1,0 +1,204 @@
+# ===== ARQUIVO: categorias_produtos.txt =====
+
+CATÁLOGO COMPLETO DE CATEGORIAS
+
+ROUPAS FEMININAS
+
+Blusas e Camisetas:
+- T-shirts básicas: R$ 39,90 - R$ 59,90
+- Blusas sociais: R$ 89,90 - R$ 149,90
+- Regatas: R$ 29,90 - R$ 49,90
+- Crop tops: R$ 45,90 - R$ 69,90
+- Bodies: R$ 59,90 - R$ 89,90
+Tamanhos: PP ao GG | Cores: 15+ opções
+
+Vestidos:
+- Casuais: R$ 99,90 - R$ 159,90
+- Festa/Cocktail: R$ 189,90 - R$ 349,90
+- Longos: R$ 149,90 - R$ 279,90
+- Midi: R$ 129,90 - R$ 199,90
+- Mini: R$ 89,90 - R$ 149,90
+Tamanhos: PP ao GG | Cores e estampas variadas
+
+Calças e Shorts:
+- Jeans skinny: R$ 129,90 - R$ 199,90
+- Jeans mom/boyfriend: R$ 149,90 - R$ 229,90
+- Leggings: R$ 49,90 - R$ 79,90
+- Alfaiataria: R$ 159,90 - R$ 249,90
+- Shorts jeans: R$ 79,90 - R$ 119,90
+- Shorts alfaiataria: R$ 89,90 - R$ 139,90
+Tamanhos: 36 ao 48
+
+Saias:
+- Mini: R$ 69,90 - R$ 99,90
+- Midi: R$ 89,90 - R$ 149,90
+- Longa: R$ 99,90 - R$ 169,90
+- Jeans: R$ 89,90 - R$ 129,90
+Tamanhos: PP ao GG
+
+ROUPAS MASCULINAS
+
+Camisetas e Polos:
+- T-shirts básicas: R$ 49,90 - R$ 79,90
+- Camisetas estampadas: R$ 69,90 - R$ 99,90
+- Polos: R$ 89,90 - R$ 149,90
+- Regatas: R$ 39,90 - R$ 59,90
+- Camisas sociais: R$ 119,90 - R$ 199,90
+Tamanhos: PP ao XG | Cores variadas
+
+Calças e Bermudas:
+- Jeans slim: R$ 149,90 - R$ 219,90
+- Jeans regular: R$ 139,90 - R$ 199,90
+- Sarja: R$ 129,90 - R$ 189,90
+- Alfaiataria: R$ 179,90 - R$ 279,90
+- Bermudas jeans: R$ 99,90 - R$ 149,90
+- Bermudas sarja: R$ 89,90 - R$ 129,90
+Tamanhos: 38 ao 50
+
+Moletons e Jaquetas:
+- Moletom básico: R$ 129,90 - R$ 189,90
+- Moletom capuz: R$ 149,90 - R$ 219,90
+- Jaqueta jeans: R$ 199,90 - R$ 299,90
+- Bomber: R$ 189,90 - R$ 279,90
+- Corta-vento: R$ 159,90 - R$ 249,90
+Tamanhos: PP ao XG
+
+CALÇADOS
+
+Tênis:
+Nike:
+- Air Max: R$ 499,90 - R$ 799,90
+- Revolution: R$ 299,90 - R$ 449,90
+- Court Vision: R$ 349,90 - R$ 499,90
+
+Adidas:
+- Superstar: R$ 399,90 - R$ 549,90
+- Stan Smith: R$ 449,90 - R$ 599,90
+- Forum: R$ 499,90 - R$ 649,90
+
+Olympikus:
+- Corre 3: R$ 199,90 - R$ 299,90
+- Flip: R$ 249,90 - R$ 349,90
+
+Tamanhos: 34 ao 44 (feminino) | 38 ao 45 (masculino)
+
+Sandálias e Chinelos:
+- Havaianas: R$ 29,90 - R$ 89,90
+- Melissa: R$ 149,90 - R$ 299,90
+- Rasteiras: R$ 79,90 - R$ 149,90
+- Papetes: R$ 59,90 - R$ 129,90
+
+Sapatos Sociais:
+- Masculino: R$ 189,90 - R$ 399,90
+- Feminino: R$ 159,90 - R$ 349,90
+- Scarpin: R$ 149,90 - R$ 299,90
+
+ACESSÓRIOS
+
+Bolsas e Mochilas:
+- Bolsas pequenas: R$ 89,90 - R$ 199,90
+- Bolsas médias: R$ 149,90 - R$ 299,90
+- Bolsas grandes: R$ 199,90 - R$ 399,90
+- Mochilas: R$ 119,90 - R$ 299,90
+- Necessaires: R$ 49,90 - R$ 99,90
+
+Bonés e Chapéus:
+- Bonés lisos: R$ 49,90 - R$ 79,90
+- Bonés bordados: R$ 69,90 - R$ 99,90
+- Bucket hat: R$ 59,90 - R$ 89,90
+- Chapéu praia: R$ 79,90 - R$ 129,90
+
+Bijuterias e Relógios:
+- Colares: R$ 29,90 - R$ 89,90
+- Brincos: R$ 19,90 - R$ 79,90
+- Pulseiras: R$ 24,90 - R$ 69,90
+- Anéis: R$ 19,90 - R$ 59,90
+- Relógios: R$ 149,90 - R$ 499,90
+
+Cintos:
+- Básicos: R$ 49,90 - R$ 89,90
+- Couro: R$ 89,90 - R$ 149,90
+- Lona: R$ 39,90 - R$ 69,90
+
+ÍNTIMOS E MODA PRAIA
+
+Lingerie Feminina:
+- Sutiãs: R$ 49,90 - R$ 119,90
+- Calcinhas (kit 3): R$ 39,90
+- Conjuntos: R$ 89,90 - R$ 169,90
+
+Roupa Íntima Masculina:
+- Cuecas (kit 3): R$ 49,90
+- Boxers: R$ 59,90
+- Meias (kit 3): R$ 29,90
+
+Moda Praia:
+- Biquínis: R$ 79,90 - R$ 149,90
+- Maiôs: R$ 99,90 - R$ 179,90
+- Sungas: R$ 49,90 - R$ 89,90
+- Shorts praia: R$ 59,90 - R$ 99,90
+- Saídas de praia: R$ 89,90 - R$ 159,90
+
+INFANTIL
+
+Bebês (0-2 anos):
+- Bodies (kit 3): R$ 49,90
+- Macacões: R$ 59,90 - R$ 89,90
+- Conjuntos: R$ 69,90 - R$ 99,90
+
+Crianças (2-14 anos):
+- Camisetas: R$ 29,90 - R$ 59,90
+- Calças: R$ 59,90 - R$ 99,90
+- Vestidos: R$ 69,90 - R$ 119,90
+- Shorts: R$ 39,90 - R$ 69,90
+- Tênis: R$ 99,90 - R$ 199,90
+
+COLEÇÕES ESPECIAIS
+
+Linha Sustentável:
+- Algodão orgânico
+- +15% no preço regular
+- Certificação GOTS
+- Embalagem reciclável
+
+Edição Limitada:
+- Colaborações com artistas
+- Numeração limitada
+- Preço: +30% linha regular
+- Disponível por tempo limitado
+
+Plus Size:
+- Tamanhos: GG ao EXG
+- Mesma qualidade
+- Modelagem específica
+- Preço: mesmo das demais
+
+PROMOÇÕES ATUAIS
+
+⚡ Flash Sale:
+- Toda Sexta: produto surpresa 50% OFF
+- Horário: 12h às 14h
+- Apenas online
+
+🔥 Outlet:
+- Coleções antigas: até 70% OFF
+- Estoque limitado
+- Sem troca (apenas devolução)
+
+🎁 Compre & Ganhe:
+- A cada R$ 300: ganhe meia grátis
+- A cada R$ 500: 1 camiseta básica
+- A cada R$ 800: vale R$ 100
+
+📦 Frete Grátis:
+- Sul/Sudeste: acima de R$ 150
+- Demais regiões: acima de R$ 200
+
+LANÇAMENTOS
+
+Toda Segunda:
+- Novos produtos no site
+- Newsletter com prévias
+- Acesso antecipado para cadastrados
+
+---

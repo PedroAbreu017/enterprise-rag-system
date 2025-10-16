@@ -1,0 +1,187 @@
+# ===== ARQUIVO: clima_cultura.txt =====
+
+CULTURA E CLIMA ORGANIZACIONAL
+
+Nossos Valores:
+
+1. Inovação com Propósito
+- Encorajamos experimentação e aprendizado com falhas
+- "Fail fast, learn faster"
+- 20% do tempo para projetos pessoais (sexta à tarde)
+- Budget anual de R$ 2.000/pessoa para cursos e conferências
+
+2. Transparência Radical
+- Financeiro da empresa aberto a todos (mensalmente)
+- Decisões explicadas publicamente (All Hands)
+- Feedback 360° honesto e respeitoso
+- Erros celebrados como aprendizado (Failure Fridays)
+
+3. Colaboração sobre Competição
+- Bônus por time, não individual
+- Mentoria incentivada (conta como objetivo)
+- Projetos cross-funcionais valorizados
+- Reconhecimento público de quem ajuda
+
+4. Equilíbrio e Bem-Estar
+- Sem cultura de horas extras
+- Férias obrigatórias (sem trabalhar!)
+- Flexibilidade total de horários
+- Saúde mental priorizada
+
+5. Impacto Social
+- 1% do lucro para ONGs escolhidas por votação
+- Volunteer Day: 1 dia/trimestre para voluntariado
+- Produtos acessíveis para comunidades carentes
+
+Rituais e Tradições:
+
+Diários:
+- Daily Standup (9h30): 15 min, cada um fala 2 min
+- Almoço em conjunto (12h-13h): subsidiado, mesas grandes
+- Café da tarde (15h30): frutas, café, papo
+
+Semanais:
+- Friday Beers (17h): cerveja, jogos, networking
+- Demo Friday (16h): mostre o que fez na semana
+- Retrospectiva de Time: o que foi bom/ruim, melhorias
+
+Mensais:
+- All Hands (1ª sexta, 16h): CEO apresenta números, estratégia, Q&A
+- Birthday Celebrations: bolo e parabéns para aniversariantes do mês
+- Lunch Roulette: almoço aleatório com pessoas de outros times
+
+Trimestrais:
+- Offsite de Time: 1 dia fora do escritório, team building + planejamento
+- Hackathon: 48h para criar algo inovador, prêmio de R$ 10k para vencedor
+- Town Hall: CEO + Board respondem QUALQUER pergunta
+
+Anuais:
+- Kick-Off Janeiro: 2 dias, resort, apresentação estratégia do ano
+- Festa de Final de Ano: open bar, premiações, diversão
+- Dia da Família: traga parentes para conhecer a empresa
+
+Benefícios de Cultura:
+
+Home Office Flexível:
+- Híbrido: 2 dias escritório, 3 remoto (você escolhe)
+- Totalmente remoto: aprovação do gestor
+- Auxílio home office: R$ 500/mês (internet + mobília)
+
+Dress Code:
+- Casual: shorts, camiseta, chinelo OK
+- Use o bom senso: reuniões com clientes externos → um pouco mais formal
+- Sem julgamento: vista-se como se sentir confortável
+
+Comida e Bebida:
+- Café da manhã: frutas, pães, café (grátis)
+- Almoço: R$ 30/dia subsidiado (60% empresa, 40% você)
+- Snacks infinitos: geladeira e despensa sempre cheias
+- Cerveja na geladeira (consumo moderado, por favor!)
+
+Espaços:
+- Salas de reunião temáticas (Harry Potter, Star Wars, etc)
+- Biblioteca com +500 livros técnicos e ficção
+- Game room: PS5, fliperama, ping pong, pebolim
+- Quiet room: espaço para focar sem interrupções
+- Nap pods: soneca de 20 min quando precisar
+
+Pets:
+- Pet-friendly! Traga seu cachorro (gatos também)
+- Área externa para passear
+- Comedouros e água disponíveis
+
+Pesquisa de Clima:
+
+Frequência: Trimestral (anônima)
+Plataforma: CultureAmp
+Tempo: 10 minutos
+Taxa de resposta esperada: >90%
+
+Temas Avaliados:
+- Satisfação geral (eNPS)
+- Relacionamento com gestor
+- Clareza de objetivos
+- Ferramentas e recursos
+- Equilíbrio trabalho/vida
+- Alinhamento com valores
+- Oportunidades de crescimento
+- Reconhecimento
+
+Ação:
+- Resultados apresentados no All Hands
+- Action plans criados por time
+- Follow-up no próximo trimestre
+- Bônus de liderança atrelado ao score do time
+
+Canais de Comunicação:
+
+Slack:
+- #general: comunicados oficiais
+- #random: memes, conversas aleatórias
+- #kudos: reconhecimento público
+- #help: peça ajuda, alguém sempre responde
+- Canais de times e projetos
+
+Email:
+- Apenas para coisas formais ou externas
+- Resposta esperada: 24h úteis
+- Evite emails depois das 18h
+
+Newsletter Semanal:
+- Enviada segundas 9h
+- Highlights da semana, novos membros, conquistas
+
+Intranet:
+- Portal RH: documentos, políticas, benefícios
+- Wiki: processos, tutoriais, FAQs
+
+Reconhecimento:
+
+Programa Kudos:
+- Qualquer um pode dar kudos para colegas
+- #kudos no Slack ou sistema interno
+- Mensalmente: top 3 recebem prêmio (R$ 500 Amazon)
+
+Prêmio MVP:
+- Trimestral, votação anônima
+- Pessoa que mais viveu os valores
+- Prêmio: R$ 2.000 + troféu + jantar com CEO
+
+Years of Service:
+- 1 ano: carta personalizada + presente
+- 3 anos: viagem (R$ 3.000)
+- 5 anos: dia especial + bônus (R$ 5.000)
+
+Eventos e Comemorações:
+- Carnaval: bloquinho da empresa
+- Dia das Crianças: kids day, traga filhos
+- Halloween: concurso de fantasias
+- Copa do Mundo: telão, jogos ao vivo
+
+Iniciativas de Bem-Estar:
+
+Programa de Saúde Mental:
+- Terapia gratuita: 8 sessões/ano
+- Meditação guiada (quartas 8h)
+- Yoga online (terças e quintas 18h)
+- App Calm Premium (grátis)
+
+Atividade Física:
+- Gympass: R$ 50/mês (empresa paga o resto)
+- Corridas em grupo (sábados 7h)
+- Desafios fitness (prêmios para metas)
+
+Educação Financeira:
+- Workshops trimestrais
+- Consultoria gratuita 1x/ano
+- Investimento para iniciantes
+
+Desenvolvimento Pessoal:
+- Book club mensal
+- TED Talks Fridays
+- Cursos de soft skills
+
+Entre em Contato:
+- Cultura: cultura@empresa.com
+- Sugestões: caixadeideias@empresa.com
+- Eventos: eventos@empresa.com

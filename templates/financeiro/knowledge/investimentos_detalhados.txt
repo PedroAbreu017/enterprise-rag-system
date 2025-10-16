@@ -1,0 +1,190 @@
+# ===== ARQUIVO: investimentos_detalhados.txt =====
+
+INVESTIMENTOS E APLICAÇÕES
+
+Produtos de Investimento Disponíveis:
+
+RENDA FIXA
+
+CDB (Certificado de Depósito Bancário):
+- Rentabilidade: 100% a 120% do CDI
+- Prazo: 30 dias a 5 anos
+- Liquidez: diária ou no vencimento
+- Investimento mínimo: R$ 500
+- Risco: baixo (garantido pelo FGC até R$ 250 mil)
+- Imposto: regressivo (22,5% até 15% no IR)
+- Ideal para: reserva de emergência, objetivos curto prazo
+
+LCI/LCA (Letras de Crédito):
+- Rentabilidade: 85% a 95% do CDI (ISENTO de IR)
+- Prazo: mínimo 90 dias (carência)
+- Liquidez: somente no vencimento
+- Investimento mínimo: R$ 1.000
+- Risco: baixo (FGC até R$ 250 mil)
+- Ideal para: quem está em faixa alta de IR
+
+Tesouro Direto:
+- Tesouro Selic: 100% da Taxa Selic, liquidez diária, ideal para emergências
+- Tesouro Prefixado: taxa fixa (ex: 11,5% ao ano), melhor para cenário de queda de juros
+- Tesouro IPCA+: protege da inflação + juros reais (ex: IPCA + 6%)
+- Investimento mínimo: R$ 30
+- Risco: baixíssimo (governo federal)
+- Taxa de custódia: 0,20% ao ano (B3)
+
+RENDA VARIÁVEL
+
+Ações:
+- Compra de participação em empresas
+- Rentabilidade: dividendos + valorização
+- Risco: alto (pode perder dinheiro)
+- Investimento mínimo: 1 lote (geralmente 100 ações)
+- Recomendado: ter conhecimento ou assessoria
+- Diversifique: no mínimo 8-10 empresas diferentes
+
+Fundos de Investimento:
+- FI Renda Fixa: conservador, 100% em títulos
+- FI Multimercado: diversificado, gestor ativo
+- FI Ações: arrojado, 67%+ em ações
+- Taxa de administração: 0,5% a 2,5% ao ano
+- Come-cotas: desconto semestral de IR
+- Investimento mínimo: R$ 500 a R$ 10.000
+
+ETFs (Exchange Traded Funds):
+- BOVA11: réplica do Ibovespa
+- SMAL11: small caps
+- IVVB11: S&P 500 em reais
+- Taxa: 0,1% a 0,5% ao ano (baixa!)
+- Negociação: como ações, tempo real
+- Ideal para: diversificação simples
+
+Fundos Imobiliários (FIIs):
+- Investimento em imóveis
+- Rendimento: aluguel mensal (ISENTO de IR até R$ 200 mil)
+- Tipos: tijolos (prédios), papéis (CRIs), fundos de fundos
+- Investimento mínimo: 1 cota (~R$ 100)
+- Risco: médio
+- Ideal para: renda passiva mensal
+
+PREVIDÊNCIA PRIVADA
+
+PGBL:
+- Deduz até 12% da renda bruta no IR
+- Tributação: sobre todo valor resgatado
+- Ideal para: quem faz declaração completa
+
+VGBL:
+- Não deduz IR
+- Tributação: apenas sobre rendimentos
+- Ideal para: quem faz declaração simples ou isento
+
+Taxas:
+- Carregamento: 0% (negociável)
+- Administração: 0,5% a 2% ao ano
+- Tabela: regressiva (35% a 10%) ou progressiva
+
+CRIPTOMOEDAS
+
+Disponíveis:
+- Bitcoin (BTC)
+- Ethereum (ETH)
+- USDC (stablecoin)
+- Solana, Cardano, Polygon
+
+Investimento mínimo: R$ 50
+Risco: altíssimo (volatilidade extrema)
+Custódia: carteira digital no app
+Taxa: 0,5% por transação
+Horário: 24/7
+⚠️ Invista apenas o que pode perder
+
+Perfil de Investidor:
+
+Conservador:
+- 80% Renda Fixa
+- 15% Fundos Multimercado
+- 5% Ações/FIIs
+- Objetivo: preservar capital
+
+Moderado:
+- 50% Renda Fixa
+- 30% Fundos/FIIs
+- 20% Ações
+- Objetivo: equilibrar segurança e crescimento
+
+Arrojado:
+- 30% Renda Fixa
+- 50% Ações
+- 20% Alternativos (FIIs, Cripto)
+- Objetivo: máximo retorno (aceita risco)
+
+Como Investir:
+
+Pelo App:
+1. Menu > Investimentos
+2. Escolha o produto
+3. Valor e prazo
+4. Confirme com senha/biometria
+5. Dinheiro é debitado da conta corrente
+
+Pelo Internet Banking:
+1. Acesse Investimentos
+2. Simule antes de aplicar
+3. Compare rentabilidades
+4. Aplique
+
+Assessoria Gratuita:
+- Clientes Premium: gestor dedicado
+- Agendamento: 0800-XXX ou app
+- Recomendações personalizadas
+- Rebalanceamento de carteira
+
+Horários de Aplicação:
+- Renda Fixa: até 16h (D+0)
+- Tesouro Direto: até 18h
+- Ações/Fundos: até 15h (D+0)
+- Após horário: valor entra D+1
+
+Resgate:
+- CDB liquidez diária: cai na conta em D+1
+- Tesouro Selic: D+1
+- Fundos: D+1 a D+30 (veja regulamento)
+- Ações: D+2
+- Sem taxa de resgate
+
+Imposto de Renda:
+
+Renda Fixa (tabela regressiva):
+- Até 180 dias: 22,5%
+- 181-360 dias: 20%
+- 361-720 dias: 17,5%
+- Acima 720 dias: 15%
+
+Ações:
+- Day trade: 20% (pago por você)
+- Swing trade: 15% (pago por você via DARF)
+- Isenção: vendas até R$ 20 mil/mês
+
+FIIs:
+- Rendimentos: isento até R$ 200 mil investidos
+- Ganho de capital: 20%
+
+Declaração:
+- Enviamos informe de rendimentos em fevereiro
+- Baixe: App > Documentos > IR 2025
+
+Simuladores:
+- Acesse: app > Investimentos > Simular
+- Compare produtos
+- Projeção de rentabilidade
+- Considere inflação e impostos
+
+Educação Financeira:
+- Cursos grátis: app > Academia
+- Webinars mensais com especialistas
+- Newsletter semanal: insights de mercado
+- E-book "Investir do Zero": baixe grátis
+
+Dúvidas:
+- Assessoria: 0800-XXX (seg-sex 8h-20h)
+- Chat: 24/7 no app
+- Email: investimentos@bancodigital.com

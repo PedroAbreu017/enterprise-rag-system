@@ -1,0 +1,110 @@
+# ===== ARQUIVO: avaliacao_desempenho.txt =====
+
+AVALIAÇÃO DE DESEMPENHO
+
+Ciclos de Avaliação:
+
+Semestral (Junho e Dezembro):
+- Autoavaliação: 1ª semana
+- Avaliação do gestor: 2ª semana
+- Calibração entre gestores: 3ª semana
+- Feedback 1-on-1: 4ª semana
+- Plano de desenvolvimento: junto com feedback
+
+Critérios Avaliados (escala 1-5):
+
+1. Performance Técnica (30%)
+- Qualidade das entregas
+- Cumprimento de prazos
+- Conhecimento técnico
+- Inovação e melhoria contínua
+
+2. Competências Comportamentais (40%)
+- Comunicação
+- Trabalho em equipe
+- Proatividade
+- Resolução de problemas
+- Adaptabilidade
+
+3. Alinhamento Cultural (20%)
+- Valores da empresa
+- Atitude positiva
+- Comprometimento
+- Ética profissional
+
+4. Objetivos e Resultados (10%)
+- OKRs atingidos
+- Impacto no negócio
+- Metas individuais
+
+Escala de Classificação:
+- 5: Excepcional (supera amplamente expectativas)
+- 4: Acima da expectativa (entrega consistente de excelência)
+- 3: Atende expectativa (desempenho sólido e confiável)
+- 2: Abaixo da expectativa (necessita desenvolvimento)
+- 1: Insatisfatório (requer ação imediata)
+
+Processo de Autoavaliação:
+- Acesse o sistema: Portal RH > Avaliações
+- Prazo: 7 dias corridos
+- Responda todas as perguntas objetivamente
+- Inclua exemplos concretos de conquistas
+- Liste desafios enfrentados
+- Proponha objetivos futuros
+
+Feedback 1-on-1:
+- Reunião privada com seu gestor (60 min)
+- Discussão aberta sobre pontos fortes e desenvolvimento
+- Definição de PDI (Plano de Desenvolvimento Individual)
+- Metas para próximo ciclo
+- Discussão de carreira e aspirações
+
+Consequências da Avaliação:
+
+Média 4.5-5.0:
+- Bônus de performance: 20-30% do salário
+- Prioridade em promoções
+- Participação em projetos estratégicos
+- Fast track de carreira
+
+Média 3.5-4.4:
+- Bônus: 10-15% do salário
+- Elegível para promoções
+- Desenvolvimento contínuo
+
+Média 2.5-3.4:
+- Bônus: 5% do salário
+- PDI obrigatório
+- Acompanhamento mensal com gestor
+- Reavaliação em 3 meses
+
+Média < 2.5:
+- Sem bônus
+- PIP (Plano de Melhoria de Performance) - 90 dias
+- Reuniões semanais com RH + Gestor
+- Possível desligamento se não houver melhora
+
+Plano de Desenvolvimento Individual (PDI):
+- Criado em conjunto (colaborador + gestor)
+- Duração: 6 meses
+- Inclui:
+  * Habilidades a desenvolver (3-5)
+  * Ações concretas (cursos, mentorias, projetos)
+  * Prazos e marcos
+  * Acompanhamento mensal
+- Revisado na próxima avaliação
+
+Calibração Entre Gestores:
+- Reunião entre líderes para equalizar critérios
+- Garante justiça e consistência
+- Distribui avaliações segundo curva:
+  * Top 10%: nota 5
+  * 20%: nota 4
+  * 50%: nota 3
+  * 15%: nota 2
+  * 5%: nota 1
+
+Recursos e Suporte:
+- Guia completo: Portal RH > Documentos
+- Dúvidas: avaliacoes@empresa.com
+- Suporte presencial: agende com RH

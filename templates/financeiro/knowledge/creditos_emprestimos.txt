@@ -1,0 +1,217 @@
+# ===== ARQUIVO: credito_emprestimos.txt =====
+
+CRÉDITO E EMPRÉSTIMOS
+
+CARTÃO DE CRÉDITO
+
+Limite:
+- Análise automática ao abrir conta
+- Baseado em: renda, score, relacionamento
+- Inicial: R$ 500 a R$ 10.000
+- Aumento: a cada 6 meses ou solicitando
+- Compras parceladas compartilham limite
+
+Taxas:
+- Anuidade: R$ 0 (isento)
+- Juros rotativo: 14,99% ao mês (🔥 CUIDADO)
+- Parcelamento de fatura: 8,99% ao mês
+- Saque: R$ 15 + 12,99% ao mês
+- Compra internacional: IOF 6,38%
+
+Modalidades de Pagamento:
+- À vista: sem juros
+- Parcelado sem juros: 2x a 12x (lojista paga)
+- Parcelado com juros: acima 12x
+- Fatura total: vence dia XX (seu dia escolhido)
+- Pagamento mínimo: 15% da fatura (NÃO recomendado!)
+
+Programa de Pontos:
+- 1 ponto a cada R$ 1 gasto
+- Validade: 24 meses
+- Troca por:
+  * Milhas (1 ponto = 0,8 milhas)
+  * Cashback (1000 pontos = R$ 10)
+  * Produtos (catálogo no app)
+- Pontos em dobro: viagens, gastronomia
+
+Seguros Inclusos (Platinum/Black):
+- Compra protegida: reembolso se produto quebrar (90 dias)
+- Garantia estendida: +1 ano além da do fabricante
+- Seguro viagem: até USD 50.000
+- Proteção preço: se achar mais barato em 15 dias, devolvemos diferença
+
+Como Evitar Juros:
+✅ Pague sempre o valor TOTAL da fatura
+✅ Configure débito automático
+✅ Use até 30% do limite (ajuda no score)
+❌ NUNCA pague só o mínimo
+
+EMPRÉSTIMO PESSOAL
+
+Condições:
+- Valor: R$ 1.000 a R$ 100.000
+- Prazo: 6 a 60 meses
+- Taxa: 1,99% a 8,99% ao mês (depende do perfil)
+- Aprovação: em até 24h
+- Dinheiro na conta: mesmo dia
+
+Documentos Necessários:
+- RG e CPF
+- Comprovante de renda (últimos 3 holerites ou Decore)
+- Comprovante de residência (últimos 90 dias)
+- Selfie segurando documento
+
+Tipos:
+
+Pessoal Simples:
+- Sem garantia
+- Taxa mais alta: 4,99% a 8,99% ao mês
+- Aprovação rápida
+- Ideal para: emergências, oportunidades
+
+Com Garantia (Home Equity):
+- Imóvel como garantia
+- Taxa baixa: 0,99% a 1,99% ao mês
+- Valor alto: até 60% do imóvel
+- Prazo longo: até 240 meses
+- Requer avaliação do imóvel
+
+Consignado:
+- Desconto direto na folha de pagamento
+- Taxa menor: 1,99% a 3,99% ao mês
+- Precisa: ser funcionário público, CLT em empresa conveniada, ou aposentado INSS
+- Margem: até 35% do salário
+
+Simulador:
+1. App > Crédito > Simular Empréstimo
+2. Informe valor desejado
+3. Escolha prazo
+4. Veja parcelas e taxa
+5. Solicite (análise automática)
+
+Análise de Crédito:
+- Score de crédito (300-1000)
+- Renda comprovada
+- Histórico de pagamentos
+- Dívidas existentes (consulta SCR)
+- Taxa de comprometimento: até 30% da renda
+
+Score e Como Melhorar:
+- 0-300: muito baixo (difícil aprovar)
+- 301-500: baixo (taxas altas)
+- 501-700: regular (condições normais)
+- 701-900: bom (melhores taxas)
+- 901-1000: excelente (taxa mínima)
+
+Como aumentar:
+✅ Pague contas em dia
+✅ Mantenha CPF regularizado
+✅ Use crédito com responsabilidade
+✅ Cadastre contas de água, luz no app
+✅ Mantenha dados atualizados
+⏰ Leva 6 meses para melhorar
+
+Portabilidade:
+- Transfira dívida de outro banco
+- Reduzimos a taxa em até 50%
+- Sem custo de transferência
+- Prazo: até 5 dias úteis
+- Simule: app > Portabilidade
+
+Renegociação:
+- Está com dificuldade? Renegocie!
+- Desconto de até 90% em juros
+- Prazo estendido
+- Entrada facilitada
+- Sem burocracia
+
+Quitação Antecipada:
+- Direito de quitar a qualquer momento
+- Recebe desconto nos juros futuros
+- Sem multa
+- Solicite: app ou central
+
+FINANCIAMENTO
+
+Imóvel:
+- Valor: até R$ 1,5 milhão
+- Entrada: 20% do valor
+- Prazo: até 35 anos
+- Taxa: 9,5% + TR ao ano
+- Sistema: SAC ou Price
+- Use FGTS como entrada
+- Simulação gratuita
+
+Veículo:
+- Valor: até R$ 300 mil
+- Entrada: 20% a 30%
+- Prazo: 12 a 60 meses
+- Taxa: 1,99% ao mês
+- Carro como garantia
+- Transferência incluída
+
+ANTECIPAÇÃO DE RECEBÍVEIS
+
+Antecipe suas Vendas:
+- Parcelado no cartão? Receba à vista
+- Taxa: 2,99% ao mês
+- Prazo: até 12 meses antecipados
+- Ideal para: capital de giro
+- Para: MEI, empresas
+
+CHEQUE ESPECIAL
+
+Características:
+- Limite automático: R$ 200 a R$ 5.000
+- Uso: saldo negativo na conta
+- Taxa: 8,99% ao mês
+- Uso temporário: até 30 dias
+- ⚠️ EMERGENCIAL (taxa alta!)
+
+Como Funciona:
+- Você tem R$ 1.000 na conta
+- Limite especial: R$ 500
+- Pode gastar até R$ 1.500
+- Juros: apenas sobre o que usar
+
+Melhor Usar:
+1º Reserva de emergência (CDB líquido)
+2º Empréstimo pessoal (taxa menor)
+3º Cartão parcelado (até sem juros)
+4º Cheque especial (última opção!)
+
+CDC (Crédito Direto ao Consumidor):
+- Crédito na loja (geladeira, TV, etc)
+- Taxa: 3,99% a 12% ao mês (varia)
+- Compare SEMPRE com:
+  * Pagar à vista com desconto
+  * Parcelar sem juros no cartão
+  * Nosso empréstimo pessoal
+
+Endividamento Responsável:
+
+Regra 30-30-30-10:
+- 30% moradia
+- 30% alimentação
+- 30% despesas gerais
+- 10% lazer/poupança
+
+Sinais de Alerta:
+❌ Parcelas > 30% da renda
+❌ Pagando só mínimo do cartão
+❌ Usando limite todo mês
+❌ Pedindo empréstimo para pagar dívida
+❌ Nome no Serasa/SPC
+
+Se Estiver Endividado:
+1. Liste todas as dívidas
+2. Priorize: menores ou maior juros
+3. Renegocie (desconto + prazo)
+4. Corte gastos supérfluos
+5. Busque renda extra temporária
+
+Contato:
+- Simular: app 24/7
+- Contratar: app ou 0800-XXX
+- Dúvidas: chat no app
+- Renegociação: credito@bancodigital.com

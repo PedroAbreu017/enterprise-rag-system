@@ -1,0 +1,87 @@
+# ===== ARQUIVO: migracao_dados.txt =====
+
+GUIA DE MIGRAÇÃO DE DADOS
+
+Importação de Outras Ferramentas:
+
+De Trello:
+1. Exporte board: Menu > More > Print and Export > Export JSON
+2. No TaskFlow: Settings > Import > Select Trello
+3. Upload do arquivo JSON
+4. Mapeamento automático:
+   - Lists → Stages
+   - Cards → Tasks
+   - Members → Team Members
+   - Labels → Tags
+5. Tempo: 2-5 minutos para 100 cards
+6. Mantém: anexos, comentários, datas, assignees
+
+De Asana:
+1. Asana: Export Project > JSON
+2. TaskFlow: Settings > Import > Select Asana
+3. Upload e mapeamento automático
+4. Preserva: seções, subtarefas, custom fields (se no plano Pro+)
+
+De Jira:
+1. Jira: Settings > System > Backup
+2. Download XML
+3. TaskFlow: Import > Jira XML
+4. Mapeamento de campos:
+   - Sprints → Projects
+   - Issues → Tasks
+   - Story points → Custom field
+5. Nota: Requer plano Pro ou superior
+
+De Monday.com:
+1. Export board como CSV
+2. TaskFlow: Import > CSV
+3. Map columns manualmente
+4. Preview antes de confirmar
+
+Planilhas Excel/Google Sheets:
+- Formato suportado: .xlsx, .csv
+- Colunas obrigatórias: Title
+- Colunas opcionais: Description, Assignee (email), Due Date (YYYY-MM-DD), Priority, Status
+- Exemplo template: disponível em Settings > Import > Download Template
+
+Importação em Massa via API:
+```python
+import requests
+import pandas as pd
+
+# Ler CSV
+df = pd.read_csv('tarefas.csv')
+
+# Autenticar
+headers = {'Authorization': 'Bearer TOKEN'}
+
+# Criar tarefas
+for _, row in df.iterrows():
+    requests.post(
+        'https://api.taskflow.com/v1/tasks',
+        json={'title': row['titulo'], 'description': row['descricao']},
+        headers=headers
+    )
+```
+
+Exportação de Dados:
+- Formatos: CSV, JSON, Excel, PDF
+- Frequência: manual ou agendada (semanal/mensal)
+- Dados incluídos: tarefas, projetos, comentários, anexos, logs
+- LGPD: exportação inclui todos dados pessoais
+
+Backup Automático:
+- Plano Pro+: backup diário automático
+- Retenção: 30 dias
+- Restauração: self-service em Settings > Backups
+
+Dicas para Migração Suave:
+1. Faça teste com projeto pequeno primeiro
+2. Comunique equipe com antecedência
+3. Deixe ferramenta antiga read-only por 2 semanas
+4. Valide dados após importação
+5. Treine equipe nos primeiros 3 dias
+
+Suporte para Migração:
+- Plano Enterprise: suporte dedicado incluso
+- Planos menores: guias e vídeos em https://help.taskflow.com/migration

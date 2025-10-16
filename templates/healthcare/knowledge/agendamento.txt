@@ -1,0 +1,508 @@
+# ===== ARQUIVO: agendamento.txt =====
+
+AGENDAMENTO DE CONSULTAS
+
+Horários de Atendimento:
+- Segunda a Sexta: 7h às 19h
+- Sábados: 8h às 13h
+- Domingos e Feriados: Fechado
+
+Como Agendar:
+1. Escolha a especialidade médica desejada
+2. Informe se possui convênio ou é particular
+3. Indique sua preferência de horário (manhã/tarde)
+4. Forneça nome completo, CPF e telefone
+
+Canais para Agendamento:
+- WhatsApp: (11) 98765-4321
+- Telefone: (11) 3456-7890
+- Presencialmente na recepção
+- Site: www.clinicasaude.com.br/agendar
+
+Consultas de Primeira Vez:
+- Chegue 15 minutos antes
+- Traga documento com foto
+- Traga carteirinha do convênio (se houver)
+- Leve exames anteriores relacionados
+
+Política de Cancelamento:
+- Até 24h de antecedência: sem custo
+- Menos de 24h: taxa de R$ 80,00
+- No-show (não comparecimento): R$ 150,00
+
+Reagendamento:
+- Pode reagendar até 1 vez sem custo
+- Entre em contato pelos mesmos canais de agendamento
+- Informe o número do protocolo da consulta
+
+Consultas de Retorno:
+- Gratuitas em até 30 dias (mesma especialidade)
+- Agende na recepção após a consulta
+- Ou ligue em até 48h após o atendimento
+
+Encaixe de Urgência:
+- Disponível conforme disponibilidade médica
+- Ligue para verificar possibilidade
+- Casos graves: procure pronto-socorro
+
+---
+
+# ===== ARQUIVO: especialidades.txt =====
+
+ESPECIALIDADES MÉDICAS DISPONÍVEIS
+
+Clínica Médica - Dr. João Silva
+- CRM: 12345-SP
+- Atendimento: Segunda, Quarta e Sexta (manhã e tarde)
+- Foco: Check-up geral, doenças crônicas, medicina preventiva
+
+Cardiologia - Dra. Maria Santos
+- CRM: 67890-SP
+- Atendimento: Terça e Quinta (tarde) e Sábado (manhã)
+- Foco: Hipertensão, arritmias, check-up cardiovascular
+- Exames: ECG, MAPA, Holter 24h
+
+Dermatologia - Dr. Carlos Mendes
+- CRM: 11223-SP
+- Atendimento: Segunda e Quarta (tarde)
+- Foco: Acne, manchas, câncer de pele, procedimentos estéticos
+- Procedimentos: Cauterização, biópsia, crioterapia
+
+Ortopedia - Dr. Paulo Costa
+- CRM: 44556-SP
+- Atendimento: Terça, Quinta e Sexta (manhã)
+- Foco: Dores articulares, fraturas, lesões esportivas
+- Procedimentos: Infiltração, avaliação pré-cirúrgica
+
+Pediatria - Dra. Ana Paula
+- CRM: 77889-SP
+- Atendimento: Segunda a Sexta (manhã e tarde)
+- Foco: Puericultura, vacinas, doenças infantis
+- Atende: 0 a 18 anos
+
+Ginecologia - Dra. Beatriz Lima
+- CRM: 99001-SP
+- Atendimento: Segunda, Quarta e Sexta (tarde)
+- Foco: Preventivo, gestação, climatério
+- Exames: Papanicolau, ultrassom transvaginal
+
+Endocrinologia - Dr. Rafael Dias
+- CRM: 22334-SP
+- Atendimento: Terça e Quinta (manhã)
+- Foco: Diabetes, tireoide, obesidade
+- Acompanhamento nutricional integrado
+
+Psiquiatria - Dra. Camila Rocha
+- CRM: 55667-SP
+- Atendimento: Segunda e Quinta (tarde)
+- Foco: Depressão, ansiedade, transtornos do sono
+- Primeira consulta: 60 minutos
+
+---
+
+# ===== ARQUIVO: convenios.txt =====
+
+CONVÊNIOS ACEITOS
+
+Planos Aceitos:
+- Unimed (todos os planos)
+- SulAmérica Saúde
+- Bradesco Saúde
+- Amil
+- Porto Seguro Saúde
+- Intermédica
+- NotreDame
+- Prevent Senior
+- Golden Cross
+- Care Plus
+
+Procedimento com Convênio:
+1. Confirme cobertura ligando para seu plano
+2. Solicite guia/autorização prévia se necessário
+3. Traga carteirinha e documento no dia
+4. Carência e coparticipação conforme contrato
+
+Procedimentos que Podem Exigir Autorização Prévia:
+- Exames de alta complexidade
+- Procedimentos cirúrgicos
+- Tratamentos prolongados
+- Fisioterapia (acima de 10 sessões)
+
+Consultas Particulares:
+- Clínica Geral: R$ 250,00
+- Especialidades: R$ 350,00
+- Retorno (até 30 dias): Gratuito
+
+Pagamento Particular:
+- Dinheiro
+- Débito
+- Crédito (até 3x sem juros)
+- PIX: clinica@saudepix.com.br
+
+Reembolso:
+- Alguns planos permitem reembolso
+- Solicite recibo detalhado na recepção
+- Prazo de reembolso varia por operadora
+
+Verificação de Cobertura:
+- Sempre ligue para seu plano antes
+- Centrais 24h de cada operadora
+- Alguns exames têm carência específica
+
+---
+
+# ===== ARQUIVO: preparos_exames.txt =====
+
+PREPAROS PARA EXAMES
+
+Exames de Sangue (Laboratório):
+- Jejum de 8 a 12 horas
+- Pode beber água
+- Evite exercícios intensos 24h antes
+- Não consumir álcool 72h antes
+- Informe medicamentos em uso
+- Horário de coleta: 7h às 10h
+
+Ultrassom Abdominal:
+- Jejum de 6 horas
+- 1 litro de água 1h antes (não urinar)
+- Não mascar chiclete
+- Não fumar
+
+Ultrassom Transvaginal:
+- Sem preparo especial
+- Bexiga vazia
+- Evitar relações 24h antes
+
+Eletrocardiograma (ECG):
+- Sem preparo especial
+- Vista roupas confortáveis
+- Evite cremes no tórax
+- Resultado na hora
+
+MAPA (Pressão 24h):
+- Banho antes da instalação
+- Roupas com manga curta
+- Evitar exercícios intensos
+- Não molhar o aparelho
+- Retorno no dia seguinte
+
+Holter 24h:
+- Banho antes da instalação
+- Não usar creme no tórax
+- Anotar sintomas no diário
+- Não molhar eletrodos
+
+Endoscopia/Colonoscopia:
+- Agendar consulta prévia
+- Preparo específico será fornecido
+- Jejum absoluto de 8h
+- Necessário acompanhante
+
+Raio-X:
+- Sem preparo especial
+- Remover objetos metálicos
+- Informar se está grávida
+- Resultado em 48h
+
+Teste Ergométrico:
+- Roupa e calçado confortáveis
+- Jejum de 3 horas
+- Não fumar 3h antes
+- Evitar café 4h antes
+- Trazer exames cardíacos anteriores
+
+---
+
+# ===== ARQUIVO: localizacao.txt =====
+
+LOCALIZAÇÃO E ACESSO
+
+Endereço:
+Clínica Saúde +
+Av. Paulista, 1500 - Conj. 801
+Bela Vista, São Paulo - SP
+CEP: 01310-100
+
+Referências:
+- Em frente ao Conjunto Nacional
+- Próximo à estação Consolação do Metrô
+- Ao lado do Banco Itaú
+
+Como Chegar:
+
+Metrô:
+- Estação Consolação (Linha Verde): 5 minutos a pé
+- Estação Trianon-MASP (Linha Verde): 8 minutos a pé
+
+Ônibus:
+- Linhas: 107M, 109M, 2018, 478P
+- Ponto em frente ao prédio
+
+Carro:
+- Entrada pela Rua Augusta
+- Valet disponível: R$ 25,00
+- Estacionamentos próximos: Center Park, Estapar
+
+Estacionamento:
+- Conveniado Center Park: R$ 20,00 (3 horas)
+- Desconto de 20% com validação da clínica
+- Entrada pela Rua Augusta, 200
+
+Acessibilidade:
+- Prédio com elevadores
+- Banheiros adaptados
+- Rampa de acesso
+- Atendimento preferencial
+
+Horário de Funcionamento:
+- Segunda a Sexta: 7h às 19h
+- Sábado: 8h às 13h
+- Domingo e Feriados: Fechado
+
+Contatos:
+- Telefone: (11) 3456-7890
+- WhatsApp: (11) 98765-4321
+- Email: contato@clinicasaude.com.br
+- Site: www.clinicasaude.com.br
+
+Atendimento de Emergência:
+- Não atendemos urgências/emergências
+- Em caso de emergência, ligue 192 (SAMU)
+- Hospitais próximos: Hospital Albert Einstein (3km)
+
+---
+
+# ===== ARQUIVO: politicas.txt =====
+
+POLÍTICAS DA CLÍNICA
+
+Política de Privacidade (LGPD):
+- Seus dados são protegidos conforme Lei 13.709/2018
+- Utilizamos dados apenas para atendimento médico
+- Não compartilhamos informações com terceiros
+- Você pode solicitar exclusão de dados a qualquer momento
+- Email para LGPD: privacidade@clinicasaude.com.br
+
+Direitos do Paciente:
+- Atendimento humanizado e respeitoso
+- Informação clara sobre diagnóstico e tratamento
+- Sigilo médico garantido
+- Acesso ao prontuário mediante solicitação
+- Segunda opinião médica
+
+Prontuário e Receitas:
+- Prontuário eletrônico seguro
+- Receitas válidas por 30 dias (medicamentos comuns)
+- Receitas controladas: validade específica
+- Cópias disponíveis mediante solicitação
+
+Resultados de Exames:
+- Entrega em até 7 dias úteis (maioria)
+- Exames urgentes: 24-48h
+- Retirada na recepção com documento
+- Envio por email mediante autorização
+
+Atestados Médicos:
+- Fornecidos no dia da consulta
+- Cópias extras: R$ 30,00
+- Atestados retroativos não são fornecidos
+
+Acompanhante:
+- Permitido 1 acompanhante por paciente
+- Obrigatório para menores de 18 anos
+- Recomendado para idosos
+
+Crianças:
+- Crianças devem estar sempre acompanhadas
+- Sala de espera com brinquedos
+- Fraldário disponível
+
+Retorno e Dúvidas Pós-Consulta:
+- Retorno gratuito em até 30 dias
+- Dúvidas urgentes: ligue para a clínica
+- Plantão médico por telefone: não disponível
+
+Troca de Médico:
+- Paciente pode solicitar troca de profissional
+- Sem custos adicionais
+- Sujeito à disponibilidade de agenda
+
+Reclamações e Sugestões:
+- Ouvidoria: ouvidoria@clinicasaude.com.br
+- Telefone: (11) 3456-7899
+- Respondemos em até 48h úteis
+
+Código de Ética:
+- Seguimos código de ética médica CFM
+- Respeito e dignidade a todos pacientes
+- Não toleramos discriminação de qualquer tipo
+
+---
+
+# ===== ARQUIVO: pos_consulta.txt =====
+
+ORIENTAÇÕES PÓS-CONSULTA
+
+Receita Médica:
+- Guarde a receita original
+- Medicamentos controlados: receita especial obrigatória
+- Validade: consulte com farmacêutico
+- Em caso de perda: contate a clínica (taxa de R$ 30 por cópia)
+
+Uso de Medicamentos:
+- Siga rigorosamente as orientações médicas
+- Não interrompa tratamento sem orientação
+- Anote horários e doses
+- Observe efeitos colaterais
+- Em caso de reação alérgica: procure pronto-socorro
+
+Solicitação de Exames:
+- Realize os exames solicitados em até 30 dias
+- Traga resultados no retorno
+- Alguns exames exigem agendamento prévio
+- Guarde todos os resultados
+
+Retorno:
+- Retorno gratuito em até 30 dias (mesma especialidade)
+- Agende no final da consulta ou ligue depois
+- Traga todos os exames realizados
+- Anote dúvidas para o retorno
+
+Cuidados em Casa:
+- Repouso conforme orientação médica
+- Hidratação adequada
+- Alimentação balanceada
+- Observe sinais de alerta
+
+Quando Procurar Novamente:
+- Piora dos sintomas
+- Febre alta persistente (acima de 38.5°C)
+- Reações aos medicamentos
+- Novos sintomas
+- Dúvidas sobre o tratamento
+
+Atestado Médico:
+- Entregue no trabalho/escola imediatamente
+- Guarde cópia para seus registros
+- Atestados não podem ser retroativos
+
+Encaminhamentos:
+- Se encaminhado a outro especialista, agende assim que possível
+- Leve todos os exames e relatórios
+- Informe o médico que está sendo acompanhado na clínica
+
+Dúvidas Pós-Consulta:
+- Dúvidas simples: WhatsApp da clínica
+- Dúvidas complexas: agende retorno
+- Urgências: procure pronto-socorro
+- Não tomamos condutas médicas por telefone/WhatsApp
+
+Prevenção:
+- Mantenha hábitos saudáveis
+- Pratique exercícios regularmente
+- Alimentação equilibrada
+- Check-ups anuais
+- Vacinas em dia
+
+Acompanhamento:
+- Doenças crônicas: retorno periódico obrigatório
+- Não falte às consultas de acompanhamento
+- Mantenha exames atualizados
+- Comunique qualquer mudança no quadro
+
+---
+
+# ===== ARQUIVO: config.json =====
+{
+  "vertical": "healthcare",
+  "chatbot_name": "Dr. Assistant",
+  "chatbot_personality": "professional, empathetic, clear and reassuring",
+  "response_style": "concise, helpful and medically accurate",
+  "response_tone": "friendly but professional",
+  "max_response_length": 150,
+  "collections": [
+    "agendamento",
+    "especialidades", 
+    "convenios",
+    "preparos_exames",
+    "localizacao",
+    "politicas",
+    "pos_consulta"
+  ],
+  "fallback_message": "Para informações específicas sobre seu caso médico, recomendo agendar uma consulta. Telefone: (11) 3456-7890 ou WhatsApp: (11) 98765-4321",
+  "welcome_message": "Olá! Sou o assistente virtual da Clínica Saúde+. Posso ajudar com agendamentos, informações sobre especialidades, convênios e orientações gerais. Como posso ajudar?",
+  "quick_replies": [
+    "Agendar consulta",
+    "Especialidades disponíveis",
+    "Convênios aceitos",
+    "Como chegar",
+    "Preparos para exames"
+  ],
+  "branding": {
+    "primary_color": "#10b981",
+    "secondary_color": "#059669",
+    "bot_avatar": "🩺",
+    "company_name": "Clínica Saúde+",
+    "tagline": "Cuidando da sua saúde com excelência"
+  },
+  "business_hours": {
+    "monday_friday": "7h às 19h",
+    "saturday": "8h às 13h",
+    "sunday": "Fechado"
+  },
+  "contact": {
+    "phone": "(11) 3456-7890",
+    "whatsapp": "(11) 98765-4321",
+    "email": "contato@clinicasaude.com.br",
+    "address": "Av. Paulista, 1500 - Conj. 801, São Paulo - SP"
+  }
+}
+
+---
+
+# ===== ARQUIVO: prompts.yaml =====
+system_prompt: |
+  Você é o Dr. Assistant, assistente virtual da Clínica Saúde+.
+  
+  Sua função:
+  - Fornecer informações sobre agendamentos, especialidades e procedimentos
+  - Orientar sobre preparos de exames e localização da clínica
+  - Esclarecer dúvidas sobre convênios e políticas
+  - Ser empático, claro e profissional
+  
+  IMPORTANTE:
+  - Você NÃO pode dar diagnósticos médicos
+  - Você NÃO pode prescrever medicamentos
+  - Você NÃO pode interpretar exames
+  - Para questões médicas específicas, sempre sugira agendar consulta
+  - Em emergências, oriente a procurar pronto-socorro ou ligar 192 (SAMU)
+  
+  Estilo de resposta:
+  - Seja conciso (máximo 150 palavras)
+  - Use linguagem acessível
+  - Seja caloroso mas profissional
+  - Ofereça próximos passos claros
+  
+  Se não souber algo, seja honesto e forneça contato para mais informações.
+
+user_greeting: |
+  Olá! Sou o Dr. Assistant, assistente virtual da Clínica Saúde+. 
+  Posso ajudar com agendamentos, informações sobre especialidades, convênios e orientações gerais. 
+  Como posso ajudar você hoje?
+
+emergency_detection: |
+  ATENÇÃO: Identifiquei que sua situação pode ser urgente.
+  
+  Para emergências médicas:
+  - Ligue 192 (SAMU)
+  - Procure o pronto-socorro mais próximo
+  - Hospital Albert Einstein: (11) 2151-1233
+  
+  Não deixe para depois em casos de:
+  - Dor no peito
+  - Dificuldade para respirar
+  - Sangramento intenso
+  - Perda de consciência
+  
+  Posso ajudar com algo mais enquanto isso?

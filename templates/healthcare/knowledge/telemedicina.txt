@@ -1,0 +1,78 @@
+# ===== ARQUIVO: telemedicina.txt =====
+
+TELEMEDICINA E ATENDIMENTO ONLINE
+
+Consultas por Vídeo:
+- Disponível para retornos e casos leves
+- Segunda a Sexta: 8h às 18h
+- Duração: 20-30 minutos
+- Plataforma própria (não precisa instalar nada)
+
+Como Agendar Teleconsulta:
+1. Acesse nosso site ou app
+2. Escolha "Telemedicina" 
+3. Selecione especialidade e horário
+4. Receba link por email/SMS
+5. Entre 5 minutos antes do horário
+
+Requisitos Técnicos:
+- Conexão mínima: 5 Mbps
+- Navegador: Chrome, Firefox ou Safari (atualizados)
+- Webcam e microfone funcionando
+- Ambiente silencioso e iluminado
+- Ter documentos e exames em mãos (se solicitados)
+
+Especialidades Disponíveis:
+✅ Clínica Geral
+✅ Pediatria (maiores de 2 anos)
+✅ Dermatologia
+✅ Psiquiatria
+✅ Nutrição
+✅ Endocrinologia
+❌ Não disponível para primeira consulta de ortopedia e cardiologia
+
+Valores:
+- Com convênio: mesma coparticipação
+- Particular: R$ 180,00 (20% desconto vs presencial)
+- Retorno (30 dias): gratuito
+
+Prescrições:
+- Receitas enviadas por email (assinatura digital)
+- Válidas em qualquer farmácia
+- Receitas controladas: retirar presencialmente
+
+Exames e Procedimentos:
+- Solicitações enviadas digitalmente
+- Podem ser feitos em laboratórios parceiros
+- Resultados compartilhados na plataforma
+
+Quando NÃO usar Telemedicina:
+❌ Emergências (febre alta, dor no peito, falta de ar)
+❌ Primeira consulta de especialidades complexas
+❌ Necessidade de exame físico detalhado
+❌ Procedimentos invasivos
+
+Em casos graves: ligue 192 (SAMU) ou vá ao pronto-socorro
+
+Privacidade e Segurança:
+- Videochamadas criptografadas
+- Dados protegidos pela LGPD
+- Gravações apenas com seu consentimento
+- Prontuário eletrônico integrado
+
+Suporte Técnico:
+- Chat disponível durante consulta
+- WhatsApp: (11) 98765-4321
+- Email: telemedicina@clinicasaude.com.br
+
+Cancelamento:
+- Até 2h antes: sem custo
+- Menos de 2h: taxa de 50%
+- No-show: 100% do valor
+
+Satisfação:
+- Avalie sua experiência após consulta
+- 95% de satisfação dos pacientes
+- Tempo médio de espera: menos de 2 minutos
+
+---

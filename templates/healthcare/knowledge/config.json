@@ -1,0 +1,12 @@
+{
+  "vertical": "healthcare",
+  "chatbot_name": "Dr. Assistant",
+  "chatbot_personality": "professional, empathetic",
+  "response_style": "concise and helpful",
+  "max_response_length": 150,
+  "branding": {
+    "primary_color": "#10b981",
+    "bot_avatar": "🩺",
+    "company_name": "Clínica Saúde+"
+  }
+}

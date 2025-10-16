@@ -1,0 +1,183 @@
+# ===== ARQUIVO: vacinas.txt =====
+
+VACINAÇÃO - CALENDÁRIO E INFORMAÇÕES
+
+Vacinas Disponíveis na Clínica:
+
+ADULTOS:
+💉 Gripe (Influenza) - Anual
+   - Melhor época: Março-Abril
+   - Preço: R$ 90 (com convênio: grátis)
+   - Proteção: 6-12 meses
+
+💉 COVID-19 - Conforme campanhas
+   - Doses de reforço disponíveis
+   - Preço: Gratuito
+   - Agendar: site ou telefone
+
+💉 Hepatite B - 3 doses
+   - Esquema: 0, 1, 6 meses
+   - Preço: R$ 120 por dose
+   - Indicado: todos adultos não imunizados
+
+💉 Tétano (dT) - Reforço a cada 10 anos
+   - Preço: R$ 80
+   - Indicado: todos adultos
+
+💉 Febre Amarela - Dose única
+   - Preço: R$ 150
+   - Válida por 10 anos
+   - Obrigatória para viagens
+
+💉 HPV - 2 ou 3 doses
+   - Até 26 anos: 2 doses
+   - Acima de 26: 3 doses
+   - Preço: R$ 350 por dose
+
+💉 Pneumocócica - 1 ou 2 doses
+   - Indicado: >60 anos, imunossuprimidos
+   - Preço: R$ 280
+
+💉 Herpes Zóster - 2 doses
+   - Indicado: >50 anos
+   - Preço: R$ 650 por dose
+   - Reduz risco de cobreiro
+
+CRIANÇAS (Calendário Completo):
+
+0-2 anos:
+💉 BCG (ao nascer)
+💉 Hepatite B (ao nascer, 1m, 6m)
+💉 Pentavalente (2m, 4m, 6m)
+💉 Poliomielite (2m, 4m, 6m, 15m)
+💉 Rotavírus (2m, 4m)
+💉 Pneumocócica 10 (2m, 4m, 6m, 12m)
+💉 Meningocócica C (3m, 5m, 12m)
+💉 Febre Amarela (9m)
+💉 Tríplice Viral (12m, 15m)
+💉 Hepatite A (15m)
+💉 Varicela (15m)
+
+4-6 anos:
+💉 DTP (reforço)
+💉 Polio (reforço)
+💉 Varicela (reforço se necessário)
+
+Adolescentes:
+💉 HPV (11-14 anos)
+💉 Meningocócica ACWY (11-12 anos)
+💉 dT (reforço)
+
+GESTANTES:
+💉 dTpa (a cada gestação)
+💉 Hepatite B (se não imune)
+💉 Gripe (qualquer trimestre)
+
+⚠️ Contraindicadas:
+❌ Febre Amarela
+❌ Tríplice Viral
+❌ Varicela
+
+COMO AGENDAR VACINAÇÃO:
+
+1. Pelo site: www.clinicasaude.com.br/vacinas
+2. WhatsApp: (11) 98765-4321
+3. Telefone: (11) 3456-7890
+4. Presencialmente na recepção
+
+Não precisa agendamento:
+- Campanhas de vacinação (gripe, COVID)
+- Vacinação infantil de rotina (mediante disponibilidade)
+
+Documentos Necessários:
+✅ Carteira de vacinação (se tiver)
+✅ Documento com foto (adultos)
+✅ Carteirinha do convênio (se aplicável)
+
+Horários de Vacinação:
+📅 Segunda a Sexta: 8h às 17h
+📅 Sábado: 8h às 12h
+
+Orientações Pós-Vacina:
+
+Reações Normais:
+- Dor no local (1-2 dias)
+- Febre baixa (até 38°C)
+- Mal-estar leve
+- Inchaço no local
+
+O que fazer:
+✅ Compressa fria no local
+✅ Antitérmico se necessário (paracetamol)
+✅ Hidratação
+✅ Repouso se sentir mal
+
+Procure PS se:
+🚨 Febre alta (>39°C)
+🚨 Reação alérgica (urticária, falta de ar)
+🚨 Convulsões
+🚨 Sintomas graves
+
+Intervalo Entre Vacinas:
+- Vacinas diferentes: podem ser no mesmo dia
+- Mesma vacina: seguir esquema recomendado
+- COVID e outras: sem necessidade de intervalo
+
+Vacinas para Viagens:
+
+Destinos Internacionais:
+🌍 Febre Amarela (África, América do Sul)
+🌍 Meningite ACWY (África subsaariana)
+🌍 Hepatite A (vários destinos)
+🌍 Febre Tifoide (Ásia, África)
+
+Agendar com antecedência:
+⏰ Idealmente 4-6 semanas antes da viagem
+⏰ Certificado internacional: disponível
+
+Convênios e Vacinas:
+
+Cobertos pela maioria dos planos:
+✅ Gripe (campanha)
+✅ COVID-19
+✅ Calendário infantil obrigatório
+
+Geralmente NÃO cobertos:
+❌ Vacinas para viagem
+❌ Vacinas fora do calendário
+❌ Herpes Zóster
+
+Confirme cobertura com seu plano antes.
+
+Armazenamento e Qualidade:
+
+✅ Câmara fria monitorada 24h
+✅ Vacinas certificadas ANVISA
+✅ Controle rigoroso de validade
+✅ Rastreabilidade de lotes
+✅ Equipe treinada para aplicação
+
+Dúvidas Frequentes:
+
+P: Posso vacinar gripado?
+R: Depende. Se febre: aguarde. Se leve: geralmente sim.
+
+P: Esqueci uma dose, e agora?
+R: Não precisa recomeçar. Continue de onde parou.
+
+P: Vacina dá a doença?
+R: Não. Vacinas não causam a doença.
+
+P: Alérgico a ovo pode tomar gripe?
+R: Maioria sim, mas avalie com médico.
+
+P: Quanto tempo para imunizar?
+R: Varia: 2 semanas (gripe) a 1 mês (outras).
+
+Cartão de Vacinação Digital:
+
+📱 Acesse: conectesus.saude.gov.br
+- Histórico completo
+- Comprovante digital
+- Lembretes automáticos
+- Válido nacionalmente

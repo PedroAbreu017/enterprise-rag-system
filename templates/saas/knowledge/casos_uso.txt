@@ -1,0 +1,129 @@
+# ===== ARQUIVO: casos_uso.txt =====
+
+CASOS DE USO E MELHORES PRÁTICAS
+
+Desenvolvimento de Software:
+
+Setup Recomendado:
+- Projetos por sprint (Sprint 1, Sprint 2...)
+- Stages: Backlog → To Do → In Progress → Review → Done
+- Tags: bug, feature, enhancement, documentation
+- Custom fields: Story Points, Complexity
+
+Workflow Ágil:
+1. Product Owner cria tarefas no Backlog
+2. Sprint Planning: move para To Do
+3. Dev puxa tarefa e move para In Progress
+4. Code review: move para Review
+5. QA aprova: move para Done
+
+Integrações úteis:
+- GitHub: auto-link commits e PRs
+- Slack: notificações de status
+- Jira: sincronização bidirecional (Enterprise)
+
+Marketing e Conteúdo:
+
+Setup Recomendado:
+- Projetos por campanha ou canal
+- Stages: Ideation → Draft → Review → Approved → Published
+- Tags: blog, social, email, video, seo
+- Custom fields: Target Date, Channel, Budget
+
+Calendário Editorial:
+- View: Calendar mode
+- Filtro: por canal ou status
+- Recurring tasks: posts semanais/mensais
+- Attachments: guideline de marca, assets
+
+Vendas e CRM:
+
+Setup para Pipeline:
+- Project: cada trimestre
+- Tasks: cada oportunidade
+- Stages: Lead → Qualified → Proposal → Negotiation → Closed
+- Custom fields: Deal Value, Probability, Company
+
+Automações:
+- Lead novo → cria tarefa automaticamente
+- 3 dias sem atualização → notifica manager
+- Deal > $10k → requer aprovação
+
+RH e Onboarding:
+
+Template de Onboarding:
+- Criar projeto "Onboarding [Nome]"
+- Tarefas pré-definidas:
+  1. Enviar contrato (HR)
+  2. Configurar email (TI)
+  3. Setup workspace (TI)
+  4. Adicionar a sistemas (TI)
+  5. Reunião com manager (Manager)
+  6. Tour pela empresa (Buddy)
+- Deadline: 3 dias antes do start date
+
+Checklist de Offboarding:
+- Revogar acessos
+- Recuperar equipamentos
+- Exit interview
+- Transferir conhecimento
+
+Eventos e Projetos:
+
+Organização de Evento:
+- Projeto: Nome do Evento
+- Seções: Logística, Marketing, Palestrantes, Patrocínio
+- Timeline: 90 dias antes do evento
+- Subtarefas detalhadas com responsáveis
+- Arquivos: contratos, planilhas, materiais
+
+Best Practices Gerais:
+
+1. Nomeação Clara:
+   - Bom: "Implementar login OAuth no frontend"
+   - Ruim: "Fazer login"
+
+2. Descrições Completas:
+   - Contexto do problema
+   - Critérios de aceitação
+   - Links relevantes
+   - Anexos necessários
+
+3. Priorização:
+   - High: urgente E importante
+   - Medium: pode esperar 1 semana
+   - Low: backlog
+
+4. Subtarefas:
+   - Use para tarefas > 4 horas
+   - Máximo 7 subtarefas
+   - Cada uma com assignee
+
+5. Comentários:
+   - @ mencione pessoas
+   - Use para decisões e updates
+   - Não use como chat (use Slack)
+
+6. Tags:
+   - Max 5 tags por tarefa
+   - Use consistentemente na equipe
+   - Revise e limpe tags inutilizadas
+
+7. Custom Fields:
+   - Só crie se for usar em 80%+ tarefas
+   - Mantenha simples
+   - Documente significado
+
+Métricas de Sucesso:
+- Cycle time: < 5 dias (do To Do ao Done)
+- WIP (Work In Progress): < 3 tarefas/pessoa
+- Tasks completed per week: acompanhar trend
+- Overdue rate: < 10%
+
+Templates Prontos:
+Acesse Settings > Templates para:
+- Product Launch Checklist
+- Bug Report Template
+- Feature Request Template  
+- Weekly Sprint Template
+- Client Onboarding

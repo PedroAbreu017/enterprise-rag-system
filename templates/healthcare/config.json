@@ -1,0 +1,9 @@
+{
+  "vertical": "healthcare",
+  "chatbot_name": "Dr. Assistant",
+  "branding": {
+    "primary_color": "#10b981",
+    "bot_avatar": "🩺",
+    "company_name": "Clínica Saúde+"
+  }
+}
